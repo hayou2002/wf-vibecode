@@ -2,7 +2,7 @@
 
 > 由 wf-maker 生成，请勿手改；要改就改 `sources.json` 后重跑 `wf.py env`。
 
-更新时间：2026-11-25
+更新时间：2026-12-02
 
 ## 技能依赖
 
@@ -12,8 +12,8 @@
 | codex-vibecoding | — | 引用 | GitHub hayou2002/codex-vibecoding | npx skills add hayou2002/codex-vibecoding |
 | development-reference-library | 0.1.0 | 引用 | 本机目录 | 随本机技能目录同步（无上游仓库） |
 | git-ship | 1.1.0 | 引用 | GitHub oil-oil/git-ship | npx skills add oil-oil/git-ship |
-| oil-bug-fix | 0.1.1 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-bug-fix | npx skills add oil-oil/oil-dev-skills --skill oil-bug-fix |
-| oil-code-review | 0.4.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-code-review | npx skills add oil-oil/oil-dev-skills --skill oil-code-review |
+| oil-bug-fix | 0.1.5 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-bug-fix | npx skills add oil-oil/oil-dev-skills --skill oil-bug-fix |
+| oil-code-review | 0.4.1 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-code-review | npx skills add oil-oil/oil-dev-skills --skill oil-code-review |
 | oil-delegate | 0.6.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-delegate | npx skills add oil-oil/oil-dev-skills --skill oil-delegate |
 | oil-explore | 0.4.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-explore | npx skills add oil-oil/oil-dev-skills --skill oil-explore |
 | oil-frontend | — | 引用 | GitHub oil-oil/oil-frontend | npx skills add oil-oil/oil-frontend |
@@ -22,9 +22,9 @@
 | project-map | 0.2.0 | 引用 | GitHub hayou2002/project-map | npx skills add hayou2002/project-map |
 | vibehub | — | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx skills add oil-oil/vibe-hub-skill --skill vibehub |
 | webapp-testing | — | 引用 | GitHub anthropics/skills › skills/webapp-testing | npx skills add anthropics/skills --skill webapp-testing |
-| wf-agent-team | 0.9.0 | 引用 | GitHub hayou2002/wf-agent-team | npx skills add hayou2002/wf-agent-team |
-| wf-design | 0.7.0 | 引用 | GitHub hayou2002/wf-design | npx skills add hayou2002/wf-design |
-| wf-github-ops | 0.3.0 | 引用 | GitHub hayou2002/wf-github-ops | npx skills add hayou2002/wf-github-ops |
+| wf-agent-team | 0.18.1 | 引用 | GitHub hayou2002/wf-agent-team | npx skills add hayou2002/wf-agent-team |
+| wf-design | 0.7.3 | 引用 | GitHub hayou2002/wf-design | npx skills add hayou2002/wf-design |
+| wf-github-ops | 0.3.1 | 引用 | GitHub hayou2002/wf-github-ops | npx skills add hayou2002/wf-github-ops |
 
 ## 自定义配置
 
