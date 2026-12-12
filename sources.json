@@ -4,87 +4,8 @@
   "route": "写代码、加功能、改行为、修 bug",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-06",
+  "updated": "2026-12-12",
   "sources": [
-    {
-      "name": "arch-grower",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "arch-grower",
-        "repo": "Tobi1chi/arch-grower",
-        "url": "https://github.com/Tobi1chi/arch-grower",
-        "version": "3c8ab06bb286"
-      },
-      "recorded": "2026-12-04",
-      "uses": "面改/大改:结构推演、契约、最小闭环、任务卡与架构看板",
-      "digest": "sha256:abe97e3eb6f586c5a1fc34d5acbd701b1098b77321f47892647cf9f5310aa745",
-      "files": {
-        "docs/examples/expense-tracker-dashboard.html": "sha256:a8e347b5ea4638e872a4b038e6265b498d87436ebefee47c2a362fddf7a019ca",
-        "docs/images/dashboard-dark.png": "sha256:80264f948f7dc0dd4af5c35070476adcf177b1083122fde251905db3fc9e6952",
-        "docs/images/dashboard-light.png": "sha256:a7849b425ded9b73739a18cf856b478142da596aad1e4b6915a12879fbbf24c7",
-        "MANIFESTO.md": "sha256:e4c9898c75e58a6e67a696f35467ff27c54d2b19c882201614e81da5cf88e7fa",
-        "references/execution_and_hotswap.md": "sha256:c33a2647a558cb831a4a2f8ad3fc0f41a5691d78d3d99d9ebd8561f6073d7eff",
-        "references/grounding_guide.md": "sha256:85911dde8453c80a89c68bfaae0d34300620df81cf4635689df25806d73c1976",
-        "references/onboarding_tutorial.md": "sha256:94ba0cabd8030e6d074687144c9242d628020eec9852d076e2e5f0e77738fd08",
-        "references/stage_patterns.md": "sha256:9c10905f662573e4055e4c5cab980cd0afc36b71f665c26afe402f63d385ef5c",
-        "scripts/arch_cli.py": "sha256:0cf1e291fabc9302d5d0c20d6af5cc0723ea073bcf5f73f39b456e2181dcc426",
-        "scripts/arch_mcp.py": "sha256:10e6b699cb21a3c037495fd3e23f373f641a836c7edb7b1462106a89866bd357",
-        "scripts/dashboard_template.html": "sha256:f7887b264c576ce583c4effb478ae7eb73602b3ffd7d7a281dbbca7588fd394e",
-        "SKILL.md": "sha256:1cc32d3ef655d30ebb166f97abc45b3fcb2085123dbd5c053dd1e979b59201e4",
-        "tests/test_arch_cli.py": "sha256:a5970c04b1b76214db40cbfdfabd94edfa20e67dfff0b21e06e9361c3c17f77a"
-      }
-    },
-    {
-      "name": "development-reference-library",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "repo": "hayou2002/development-reference-library",
-        "subpath": "",
-        "commit": "",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "development-reference-library",
-        "version": "0.1.0"
-      },
-      "recorded": "2026-12-04",
-      "uses": "步骤 4 与 T2：项目内无答案时按开发问题检索官方文档、聚合入口、Skill、MCP/CLI/API；不默认安装或配置服务",
-      "digest": "sha256:f2c04946018c0604698d7ef5a321a9f8a19c8f6a6ccb1b38dc9b03eb2786bef7",
-      "files": {
-        "assets/readme/hero.svg": "sha256:755abbf5717fccf2b3777199e196976d83d5191348eb187009371bc28bbedee8",
-        "catalog.json": "sha256:a831d1ca54f7406f18b85335b06b363080e12d5a4c15b0bbea2294e5b546e9e2",
-        "scripts/references.py": "sha256:1084ec9753d63edf0973fd81927e8ffed81a80fc2d426b51f771dba38160b1ad",
-        "SKILL.md": "sha256:732c32bc8e88254bb4dc273d9e6de82df79dbef930a542dfa8aa9a31f8e04407",
-        "tests/test_references.py": "sha256:20e402fd8e5eff56fbea2624ce8603c78f01b51a250c53119bd3dbfec63ba789"
-      }
-    },
-    {
-      "name": "git-ship",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "repo": "oil-oil/git-ship",
-        "subpath": "",
-        "commit": "acd9900cc89d17aab6e391c94166c82fc62a51ed",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "git-ship"
-      },
-      "recorded": "2026-12-04",
-      "uses": "车道 5:用户明确要走分支加 PR 再合并时(git-ship 1.1.0:限时等待 + MERGED 强校验)",
-      "digest": "sha256:e2d584ab3e6cd51b3626f093ad043f38446bc4e13ff690badb6d89eeb4955f31",
-      "files": {
-        "assets/readme/hero.svg": "sha256:c88cd95a3ffc32835500cb076bea2010e3c770dbc770544dc282cbca66233a50",
-        "assets/readme/workflow.svg": "sha256:a3b5398ec27fb556333956504c016a2336202733f53a5cc0fc9b6aff8f8c6f51",
-        "README.zh-CN.md": "sha256:82ae9db22e2e4e93fd583d8b956a7a7b07f3e6c85beca5dd09c6bb3b85d70405",
-        "scripts/wait_and_merge.py": "sha256:19f11e6323716961687a3104677d687d450a0d6cc28f028c934c65f265f94745",
-        "SKILL.md": "sha256:23a9bb0bf5b4fdf8e93c9687cb8a38d3d4dbfcd504e36503daccb6fd3d893a24",
-        "tests/test_wait_and_merge.py": "sha256:36743a8de5a04069daa8c2fe465aa6a62c163e86256f92bd95664ed1e008fb0b"
-      }
-    },
     {
       "name": "oil-bug-fix",
       "mode": "reference",
@@ -92,18 +13,20 @@
         "kind": "github",
         "repo": "oil-oil/oil-dev-skills",
         "subpath": "skills/oil-bug-fix",
-        "commit": "20b8f827f79a710e6fee6b4fe240673e3d01da66",
+        "commit": "",
         "label": "magpie 库",
         "root": "library",
-        "rel": "oil-bug-fix"
+        "rel": "oil-bug-fix",
+        "url": "https://github.com/oil-oil/oil-dev-skills",
+        "version": "0.1.6"
       },
-      "recorded": "2026-12-04",
-      "uses": "车道 4 故障修复:复现、找根因、判个例/普遍、修源头、防再犯、汇报因果链",
-      "digest": "sha256:2d37f7e739591f9b67e6bfaae76e679a1d85e743ae2ac3cd63f70dcfbfc1a282",
+      "recorded": "2026-12-12",
+      "uses": "专线 1：原因不明的缺陷先复现、查根因、修源头、回归",
+      "digest": "sha256:6118e2bc045a039c0c081920e1f8c4fee25a30454f6a2c6c112daa0f7498f0f1",
       "files": {
         "evals/evals.json": "sha256:535d499aa5eabbc23c4d18233b564c9f9abfcd9a7262b7ab0668e2ec4de0ea1a",
-        "references/root-cause-methods.md": "sha256:82203423cdd2d5095e5f2ec71ad1d4b7974da7cf7506a8cc79947d296e92ca0e",
-        "SKILL.md": "sha256:11d917fc5e60fa0dfeca15e41e2f752743e821f639b7b156d4bfd13c2492b4e6"
+        "references/root-cause-methods.md": "sha256:0f3ac55a472cd2c479fa259ff6d956886ff69e92ec7e6c6ee29902184ddd38e3",
+        "SKILL.md": "sha256:795fb96c46bb984356f277f3477fa7303caed94e5c5f0d8b04e3c8eb6ea1ed14"
       }
     },
     {
@@ -117,16 +40,17 @@
         "label": "magpie 库",
         "root": "library",
         "rel": "oil-code-review",
-        "version": "0.4.1"
+        "url": "https://github.com/oil-oil/oil-dev-skills",
+        "version": "0.6.0"
       },
-      "recorded": "2026-12-04",
-      "uses": "车道 3 改完按风险评审;车道 4 复核修复;车道 5 合并前把关",
-      "digest": "sha256:9f3c34f61dfd61e63bb6b2679bcff40299acb0847925e27a6c6a686b62b42398",
+      "recorded": "2026-12-12",
+      "uses": "阶段 5：非 trivial 改动、跨模块、高风险或禁改目录的独立审查，输出 PASS / NEEDS_CHANGES",
+      "digest": "sha256:bcc159fee0369e24dfd604dd6f8a156d508d2cbadb0aaf2f55b324178877a55a",
       "files": {
-        "references/review-playbook.md": "sha256:84d81088cf19b63fd41b5dd67cac74cad7afbb4f3f967e4906bd661b8291073c",
-        "scripts/review_helper.py": "sha256:d4101b68dfc32f200bf849beef70a4e0447730f71d3e81cc0c5503ac5ef5890e",
-        "SKILL.md": "sha256:ac25014fdfa1e525f01dd85641098f81bdc51c005aa88d3463629979834ef969",
-        "tests/test_review_helper.py": "sha256:8c35221b872b18b180089006631a4f4d304ab14e1db53b0c7f96a8b21987797b"
+        "references/review-playbook.md": "sha256:8d4717e6b93f7cc9f647fa12c9aedf81173593698c4a61b9ccf9f845dc4e5744",
+        "scripts/review_helper.py": "sha256:c146e040972c7f17280c5cb5296c1fd4a9cdc0c3efbc34d295039e0ea3045ef6",
+        "SKILL.md": "sha256:60309f7444e592406a6d36ac902a500baa766aa4881cc18d15140a91e006f65d",
+        "tests/test_review_helper.py": "sha256:b092d885954f8ea89fe6ea7cbe72de99657875b51ed26e90cf0bcd5ddfa03f30"
       }
     },
     {
@@ -136,25 +60,27 @@
         "kind": "github",
         "repo": "oil-oil/oil-dev-skills",
         "subpath": "skills/oil-delegate",
-        "commit": "0669653bece5b43a5d3f02c6ab3beb28fd1172e0",
+        "commit": "",
         "label": "magpie 库",
         "root": "library",
-        "rel": "oil-delegate"
+        "rel": "oil-delegate",
+        "url": "https://github.com/oil-oil/oil-dev-skills",
+        "version": "0.8.1"
       },
-      "recorded": "2026-12-04",
-      "uses": "可选:跨 CLI 委派;Codex 内优先原生子 Agent",
+      "recorded": "2026-12-12",
+      "uses": "可选：仅在用户明确要求跨 CLI 时委派；当前宿主优先原生子 Agent",
       "config": "委派给哪个 CLI、各用途交给谁",
       "config_where": "~/.oil-dev/preferences.md",
       "config_status": "needs-setup",
-      "digest": "sha256:ed873b797bd167130ce2f9b6a8665ac7d6563f31632a2253641aa77ddd429840",
+      "digest": "sha256:8e849088cc1f119654e9cc15835ffac3abcf302b2c8b2dee75164ea857a54560",
       "files": {
         "assets/readme/delegate-illustration-find-assistant.png": "sha256:c7690be272f45792212692d867ea87e59e61321f05f4182f7e6b9e5ae7d780f6",
-        "assets/readme/hero.svg": "sha256:1541da5a7d7a0d18d481e1d90cfd05e67eaaa36180ae33099127294ef86bdaaf",
-        "assets/readme/NOTICE.md": "sha256:8ada5ffce4814afecf9ce1d1b32e7549908432771d435d892468b3bce3413318",
-        "references/runners.md": "sha256:8493213836c13b6f51fda1bab1e689c4b8c3dfd8311a619f144d096985883c99",
-        "scripts/delegate.py": "sha256:bed489ffd3b74cfaff2650868093476479f74bdffb371d59b2bc6c69913e2637",
-        "SKILL.md": "sha256:4c1caa1206346f6344ea739d2bf0f3a16a6370f5bc1895cc787fad6517b67c4a",
-        "tests/test_delegate.py": "sha256:1bfaa3b13f42cca9a79869632fde207c89b7df06b0417bd89dbb96d6fa6b3838"
+        "assets/readme/hero.svg": "sha256:d0c53da7b9e1fdf90994a3ca828e414cc72136ebf2d1f9b87ace903e314f0610",
+        "assets/readme/NOTICE.md": "sha256:5834ca64f97f69a07735b24544e77785b30adaaaac892e504616e9b1da01a120",
+        "references/runners.md": "sha256:ce815c9d06993bb686041e390fe2427494bc36379e89a8c3dd4891d5515cbc70",
+        "scripts/delegate.py": "sha256:8a5ff94c095d508f741df2e999b2a1def44bf9c0821c4815441fb64c106dd561",
+        "SKILL.md": "sha256:495b80104f78495bca6a696c2f7fd5899d67e3af92a5f06b32f0f9faa68c2296",
+        "tests/test_delegate.py": "sha256:638ded227dcb0662d3a6e6f0d166e9e9e99afddaea9a0d003cd89e7c1a06d025"
       }
     },
     {
@@ -164,21 +90,23 @@
         "kind": "github",
         "repo": "oil-oil/oil-dev-skills",
         "subpath": "skills/oil-explore",
-        "commit": "41b4f85885003743a8537aa912b8b9b0cb3c92ab",
+        "commit": "",
         "label": "magpie 库",
         "root": "library",
-        "rel": "oil-explore"
+        "rel": "oil-explore",
+        "url": "https://github.com/oil-oil/oil-dev-skills",
+        "version": "0.6.0"
       },
-      "recorded": "2026-12-04",
-      "uses": "底座 2 摸现场;车道 2/3/4 的只读盘点与可复用组件清单",
-      "digest": "sha256:296d9cad0f728fbd9af28655f7af14a64422a9bb5d49bc158a91d9d85826aae9",
+      "recorded": "2026-12-12",
+      "uses": "阶段 2：只读盘点仓库、调用链、可复用组件和真实测试命令",
+      "digest": "sha256:a7d02d9d0665bda97ef46b0a59da733c60a29937b6b4d8aabd222b8ebef88a62",
       "files": {
-        "references/parallel-exploration.md": "sha256:3136036a041efbf893c5a097e8f5705b3e3fbb82255b895e01d85b60923b57f6",
-        "scripts/preferences.py": "sha256:c7d7d6fa8f4c167c3317856a8451d6739b0d432e2e2cd05b3fd3bc5f61e12197",
-        "scripts/repo_map.py": "sha256:9cec075d7940031e2fc83241dbe95b162460d0ef00a3f86bf10723d61bf6235a",
-        "SKILL.md": "sha256:921bee5a73eeb800c07fcb6fbd3db6170e7a9fdaf8ba0d7ea28623b910e200a1",
-        "tests/test_preferences.py": "sha256:ff61f47a4223671f6c5299e0edc11f057ce555512b668d6bd126ef24cd7e8a27",
-        "tests/test_repo_map.py": "sha256:b5a623d11eca789d99eb52e2421c52f8ec1c401ce6d4d15aa9537236db2e8563"
+        "references/parallel-exploration.md": "sha256:e2c30926a8d3c2b8b6005a5cb10eee60053f9b70540716f94f88dcead730f8d3",
+        "scripts/preferences.py": "sha256:0c5d48eb6714bfb57fc0d8ffe1431fc509d484748583d8863bc8d23eee66ed6d",
+        "scripts/repo_map.py": "sha256:d5d6fc4c1e916a18f5494174fc4668bedb9507a2e03aad0906dcae8bfed9b5a5",
+        "SKILL.md": "sha256:842456ef6924dd9e42692362dc96637c44d4840ae15a233ee73b3deb7fc0de09",
+        "tests/test_preferences.py": "sha256:a0cdb242e26bff67e974df0bb412c488fb5c6296c3c7bf8e90924909b29fae2b",
+        "tests/test_repo_map.py": "sha256:f6896e0980018ce4468c705bed78f985fcb6e1dc1ee30499a6bfc7bf12884bfc"
       }
     },
     {
@@ -188,13 +116,15 @@
         "kind": "github",
         "repo": "oil-oil/oil-frontend",
         "subpath": "",
-        "commit": "13ca80ddf1c10f80d1bf1b17c118a8f38c791bf2",
+        "commit": "",
         "label": "magpie 库",
         "root": "library",
-        "rel": "oil-frontend"
+        "rel": "oil-frontend",
+        "url": "https://github.com/oil-oil/oil-frontend",
+        "version": "13ca80ddf1c10f80d1bf1b17c118a8f38c791bf2"
       },
-      "recorded": "2026-12-04",
-      "uses": "底座 4、车道 ②③：界面、交互与前端状态实现",
+      "recorded": "2026-12-12",
+      "uses": "阶段 3/4：前端实现、状态、交互和真实数据对接",
       "digest": "sha256:c06f3f53ac2fc532875a7e644bcba6d202cd01824a7f3c77088137b3799c518c",
       "files": {
         "agents/openai.yaml": "sha256:445f72090d9209a6d471dff60c6ff57aec5a7014d3332b6dbfb5849259f22de8",
@@ -226,18 +156,19 @@
         "label": "magpie 库",
         "root": "library",
         "rel": "oil-govern",
-        "version": "0.6.0"
+        "url": "https://github.com/oil-oil/oil-dev-skills",
+        "version": "0.8.0"
       },
-      "recorded": "2026-12-04",
-      "uses": "车道 6:文档、测试分层、worktree 与分支看板治理;可定时巡检",
-      "digest": "sha256:ae1a7b4083f4594b1b92f80b8639fe30aee7148a48b0b38438065426da7fb229",
+      "recorded": "2026-12-12",
+      "uses": "阶段 6 后或治理信号出现时：文档、测试分层、worktree 和分支治理；默认只报告",
+      "digest": "sha256:86cb2a845949275ba1bd864d454bdab2b1c47004a656dd3379fa220ebd686b7d",
       "files": {
-        "references/branch-board.md": "sha256:54c15d37920fd9b0f8df44d8ace3351b70288caa55202e2eecb65008e2084ef8",
-        "references/dev-profile.md": "sha256:e974ee4ae574c9ba12c8fe83eab994e045895bdc0399fb12d2b468de9896d899",
-        "references/governance-guide.md": "sha256:8cb06cff3d9f95bd16edd392787e2940990491cdce54571e143877794ff74ce0",
-        "scripts/audit_repo.py": "sha256:339ade020a03898fdcf0e2c112ffda28d938df319a7ef76453eb2524d435088c",
-        "SKILL.md": "sha256:3ffa067bbda5e53bb6180f9a007a2b2d1272742815a30dbe1e6898cfa7f96f2b",
-        "tests/test_audit_repo.py": "sha256:a0e81c90f61e5d32d4fcc1ddcea3c8b60c8238ecde445cd55a6e8d2f49b7986b"
+        "references/branch-board.md": "sha256:d9c0dda6e424afa26e76ecafffd84c5d94aa20de6a67d9f030c09a537e0cc2a7",
+        "references/dev-profile.md": "sha256:8491b4ec04e12455a3ee9fbe3d3e8c9d28d756d92b288df10dd10d70f6374a88",
+        "references/governance-guide.md": "sha256:23b9329d63d7687d9637029003f4f0c5a3213522d96507067356884a9f4f9c0f",
+        "scripts/audit_repo.py": "sha256:7b9384a00d2a91bb06dedf917b88d2d592c975fc443866bfdfe04c1fb4e34557",
+        "SKILL.md": "sha256:d64f18d14af82853bdc506a07f979c1bf18f2a15174b5e8c567c89d7f8f00292",
+        "tests/test_audit_repo.py": "sha256:a25bd8dff2990ec6a0d313295c1e70ea2a30ffbd790d707122917592b444a47d"
       }
     },
     {
@@ -251,56 +182,66 @@
         "label": "magpie 库",
         "root": "library",
         "rel": "oil-plan",
-        "version": "0.4.0"
+        "url": "https://github.com/oil-oil/oil-dev-skills",
+        "version": "0.6.0"
       },
-      "recorded": "2026-12-04",
-      "uses": "底座 3 定档与边界;车道 2/3 的验收点、分步计划与合并门禁",
-      "digest": "sha256:fdf4a7d74119fd13032a61c8573bc1271b2916856eaca381f929fe1bbc5c594b",
+      "recorded": "2026-12-12",
+      "uses": "阶段 2：把现场事实做成方案、验收、非目标、风险和回滚；T1/T2 使用",
+      "digest": "sha256:bb29439784436e2083139c07502fad142a5c3b1032e58f9d2f4ef28ca68c090a",
       "files": {
-        "references/plan-rubric.md": "sha256:bddef0ef18db1e8dec23a62e287207abdb80c6d388e88472ce9910d7f75a3950",
-        "references/subagent-mode.md": "sha256:243fb0cc31ba90ebce284a2246e5ddb6db522068433c3e9ac6e61ccf71ccd662",
-        "scripts/preferences.py": "sha256:c7d7d6fa8f4c167c3317856a8451d6739b0d432e2e2cd05b3fd3bc5f61e12197",
-        "SKILL.md": "sha256:28f6de780944b2f2559a5147b73a187f97f2d7d9c545f6360dbe9478061046d8"
+        "references/plan-rubric.md": "sha256:1d264ebf4f5d4d4dd3d29e074fbe2cf8be58058f34be1d53b04ebd32f2fba05a",
+        "references/subagent-mode.md": "sha256:d8343ad23bf4acd1a979ffa125f5b668a6dbdb2647251468080f64d263fe6137",
+        "scripts/preferences.py": "sha256:0c5d48eb6714bfb57fc0d8ffe1431fc509d484748583d8863bc8d23eee66ed6d",
+        "SKILL.md": "sha256:a959926832955d8649fe4f83d481907e43a791b0eff1ad7a9d994026d1459a5c"
       }
     },
     {
-      "name": "project-map",
+      "name": "oil-refactor",
       "mode": "reference",
       "source": {
         "kind": "github",
-        "repo": "hayou2002/project-map",
-        "subpath": "",
+        "label": "本机目录",
+        "root": "library",
+        "rel": "oil-refactor",
+        "repo": "oil-oil/oil-dev-skills",
+        "subpath": "skills/oil-refactor",
+        "url": "https://github.com/oil-oil/oil-dev-skills",
+        "version": "0.1.0"
+      },
+      "recorded": "2026-12-12",
+      "uses": "专线：只改内部结构、外部行为不变的零行为重构",
+      "digest": "sha256:b79ab8782a567a33ae3fbdd9455de89d428d94ac618b7f7fdcd2edf312bd973a",
+      "files": {
+        "references/safe-refactor-playbook.md": "sha256:ccdd4f7d7c63c881d1a52898f9f30ede5fe64080e1694401b925cee67fca880c",
+        "scripts/refactor_check.py": "sha256:772e6c7e51332641dfeea2443fcb56b55482cb537829f2866fd30b3334a282e8",
+        "scripts/refactor_diff.py": "sha256:16471c510fa053625155d9aeff3b360b436214dd547dd0612401d51f421c52ad",
+        "SKILL.md": "sha256:66f09d4c68af177299b71fb440595f32628cc257df2ef30168ad787ab62f98b5",
+        "tests/test_refactor_check.py": "sha256:f78538edea930951523fb1072c9aea9b0c38e506acf760b710c8964f18d5d950"
+      }
+    },
+    {
+      "name": "oil-research",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "oil-oil/oil-dev-skills",
+        "subpath": "skills/oil-research",
         "commit": "",
         "label": "magpie 库",
         "root": "library",
-        "rel": "project-map",
-        "version": "0.2.0"
+        "rel": "oil-research",
+        "url": "https://github.com/oil-oil/oil-dev-skills",
+        "version": "0.1.0"
       },
-      "recorded": "2026-12-04",
-      "uses": "大改开头/收口:按内容选配方和皮肤,把项目结构、进度、问题画给用户看",
-      "digest": "sha256:4b5d500ac8a9b6f5e0a19669073ad1b1fa75523c9a1f08161fb1adbead40e97b",
+      "recorded": "2026-12-12",
+      "uses": "阶段 2：仅当结论依赖仓外事实时查官方文档、版本记录、源码和一手资料",
+      "digest": "sha256:44cfb62d0cc3b312dd98973a5d79ee21f1cfd6f72d6a3a304caa404675924cf4",
       "files": {
-        "assets/paper-texture.png": "sha256:3aa411635243064ee677bb034a1ec6e0c00019fecbbf1dc6a356f8318fdbdc84",
-        "assets/readme/hero.svg": "sha256:f2fedaaf899847910d0724f3d66040885765088add5f3c53574ed04a27bdf910",
-        "recipes/comparison.md": "sha256:a03ada1e7f01b09d3d556b24c5351236602fbaf16f35c9b15306aee1712723b3",
-        "recipes/issue-board.md": "sha256:d0690b82f961a9431add5ce8a2d9659de9cc6c5f4b570cffcedfccd587fad8cd",
-        "recipes/module-map.md": "sha256:ef6957e4bd183bb4fcd26a409ef7926c3572ced1c14e1f197e00b201781ddf79",
-        "recipes/progress.md": "sha256:fddc5a930ead91b4ca4a23a0ce502c53e86f3387fbf6d7a28f5eefad198fdc7a",
-        "recipes/roadmap.md": "sha256:c734dd712e650578daaf132667c08402c43e0cdb868560547d0d80d1d86d9fd7",
-        "recipes/status-table.md": "sha256:bd591d71d2e9eb32e46211265b954c42c7391edcd53b69866bce791b471ceddf",
-        "references/hana-style.md": "sha256:f7edaef2ad8f18cc19f1dbb248dd7e98f5bb8405e4a420ee27050fc00da0a17e",
-        "references/house-style.md": "sha256:51d16301307425032aea5349b8504c4bd7f95bf8abb95683937112f8decd7293",
-        "references/notice.md": "sha256:5b307440ff34a151da989c70181a00733b19e8d6c8506a645776f966600207d3",
-        "references/recipe-selection.md": "sha256:115e2d1da5d2526dc596e5eb1b1d9c9975365c3f2301e5ffd9d5c37201ab4bbf",
-        "references/style-recipes.md": "sha256:6ebca2ac9b5bd045b0285cc805c924ffb4a39dd8deaeb17f05d4bc6fd3d44919",
-        "scripts/build_templates.py": "sha256:8e4b5d040f43ea258c0ce15f17cfe652ce8f89898c3dfc3772e6a75fb3846b2e",
-        "SKILL.md": "sha256:9a91569aa2ea5d26c4dfc0c7b1a0c2dd193c0208a1ec2bb85baf9a3e6b2cf57c",
-        "templates/comparison.html": "sha256:7109fb76f603c985d6f3478aa0d809d0cc90c291e9f7523ee92907d9dba0adcf",
-        "templates/issue-board.html": "sha256:138c05595c0268dcf1d93683f2e229514ed80fad62bd4b6a4d9ce0370b45e4c4",
-        "templates/module-map.html": "sha256:ef9966e8954e943f1680ff918ef000781ef968133e89fe9f26dd3bc2eb95c5e5",
-        "templates/progress.html": "sha256:293ffe70ec5a9215fa0ebc3b1ce07b653b342363374586ccb5dbb27b8c0c5ecb",
-        "templates/roadmap.html": "sha256:b0a9d326154953bd3859cdd2f53d13dd4e37695cfc411c0355481a9c4c5726e1",
-        "templates/status-table.html": "sha256:53049750ef2ab648c519d2270b4651dec76ad306a33faef8b87829f7df22852a"
+        "references/parallel-research.md": "sha256:7220940f610c81451238136c247d873ab8f140529379092ea4ad8c2148025d93",
+        "references/research-rubrics.md": "sha256:1b91bb88e05e429717144040e91338a25d78a374d10a5ee60b92977a3f321681",
+        "scripts/preferences.py": "sha256:0c5d48eb6714bfb57fc0d8ffe1431fc509d484748583d8863bc8d23eee66ed6d",
+        "SKILL.md": "sha256:ae071b7ced17e6b1c3d5c6c703f4cfc8db5b7bb2b3b63b2fc5046f2e2e919ac4",
+        "tests/test_preferences.py": "sha256:6e0f0bd7011fe9122d1f6ebb9720cf510ebac096a1fb74e404e9e629f615583d"
       }
     },
     {
@@ -310,13 +251,15 @@
         "kind": "github",
         "repo": "oil-oil/vibe-hub-skill",
         "subpath": "skills/vibehub",
-        "commit": "260e74549ab2d0415d727a2668de61bf730530ae",
+        "commit": "",
         "label": "magpie 库",
         "root": "library",
-        "rel": "vibehub"
+        "rel": "vibehub",
+        "url": "https://github.com/oil-oil/vibe-hub-skill",
+        "version": "260e74549ab2d0415d727a2668de61bf730530ae"
       },
-      "recorded": "2026-12-04",
-      "uses": "步骤 1：表述模糊时把需求翻准；术语给一句人话解释并使用解析器返回的链接",
+      "recorded": "2026-12-12",
+      "uses": "阶段 1：把口语需求翻准，给术语一句人话解释；不硬加教学",
       "digest": "sha256:6828b47e3ecd9a9e201f4605e489850840a723ce68215b22bc0b61c70ce711c5",
       "files": {
         "agents/openai.yaml": "sha256:18d92bcac85cc90093638a6835d79836e18dc398c605df17b8a3bd18d24350ad",
@@ -330,24 +273,25 @@
       "mode": "reference",
       "source": {
         "kind": "github",
-        "label": "本机目录",
-        "root": "shared",
-        "rel": "webapp-testing",
         "repo": "anthropics/skills",
         "subpath": "skills/webapp-testing",
+        "commit": "",
+        "label": "magpie 库",
+        "root": "library",
+        "rel": "webapp-testing",
         "url": "https://github.com/anthropics/skills",
         "version": "c82f95bc9d46"
       },
-      "recorded": "2026-12-04",
-      "uses": "步骤 6：web 界面真浏览器验证（可选）",
-      "digest": "sha256:d80f9df9fc93796408fbc2722414264d4f4b4eb36656a5738fd494698cae378e",
+      "recorded": "2026-12-12",
+      "uses": "阶段 5：web 界面真浏览器验证（可选）",
+      "digest": "sha256:daa3154eb93d6dce657cc53362778c89a0ba86598945e34161dc8b745fe04f02",
       "files": {
-        "examples/console_logging.py": "sha256:f06fbca7cdfa44ecf5bae40813b30fc758ec3280af1aab5586aa2dd384db7ad6",
-        "examples/element_discovery.py": "sha256:7e99c7caf1593a75a8b2e36847128c41962fefc604f7947426581c2b9fc2361b",
-        "examples/static_html_automation.py": "sha256:6633d0b7c3b3bef31e6baa9cef6fac57490767ee481702fe11c281d8d013b769",
-        "LICENSE.txt": "sha256:52b223c318576d65c32f70cb745f31352730e9f4c2c2c2570a66ce700f4f5a64",
-        "scripts/with_server.py": "sha256:529b5f10f6ecf2e6234747be6d6601be7ef9011ee29a3eee0879e7823f608238",
-        "SKILL.md": "sha256:8bc27790f6e6dfc2bfa6692326d4518baacf6a31dcc646d963c729adad2f7e34"
+        "examples/console_logging.py": "sha256:ea46877289acb82da7e7ce59d0bc37c8977cd57e2a006d0c88d7a1c625bf95da",
+        "examples/element_discovery.py": "sha256:d63c89604a22f8845d724e95dda45db49b1bf57c25ce0a83afbb7b8da3d402f0",
+        "examples/static_html_automation.py": "sha256:9d533aafb875ee3ab8b8ebf8f5b9003ac8d999da3d09b285cce252e623140064",
+        "LICENSE.txt": "sha256:bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+        "scripts/with_server.py": "sha256:b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd",
+        "SKILL.md": "sha256:51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2"
       }
     },
     {
@@ -361,47 +305,25 @@
         "label": "magpie 库",
         "root": "library",
         "rel": "wf-agent-team",
-        "version": "0.0.1"
+        "url": "https://github.com/hayou2002/wf-agent-team",
+        "version": "0.1.4"
       },
-      "recorded": "2026-12-04",
-      "uses": "显式启用：当前 Agent 原生固定队伍、中文阶段沟通、设计执行交接、项目档案与逐片审查；计划一次授权",
-      "digest": "sha256:d584ab7e7b3063bc8fb797c0f6b79fdeb3b30f10c4ca6cbf27c7cc69a767d790",
+      "recorded": "2026-12-12",
+      "uses": "T2 多工作流、跨天固定角色交接或单 Agent 上下文失控时自主升级；T0、同文件强耦合、严格串行不升级",
+      "digest": "sha256:0eda418b77ba35f40c86711ad13e8d50c797cd0c35b710c7714514a2ebd24836",
       "files": {
-        "agents/Designer.toml": "sha256:42ac664f1dcc5bcb73b4e59c2a4ada8384750085046407927dba8a1aa1717385",
-        "agents/Executor.toml": "sha256:905632dbfaf3a4849ca937edd7b8f9d497bad397b321aa2575ed6805082cc489",
-        "agents/ExpertAdvisor.toml": "sha256:49a0594b533bd5f457d56f9f84aac3f842d483c3df47c145afbd2411020811dd",
+        "agents/Designer.toml": "sha256:e74d93a6c03d6591ce0d641e5c45d1d2e4045615f33a94c8e93043bbec31a115",
+        "agents/Executor.toml": "sha256:98155129c1c318681fa2d66f7eaf70ddc4ed24e0eae6ccbbd1e0f8e0f51c8c06",
+        "agents/ExpertAdvisor.toml": "sha256:7ae1b14ae57e84fc52899f8c67ae399421bec0c82e301505e7b962bad41fc6df",
         "agents/Explorer.toml": "sha256:c922a99183b7b95a298b4caf82106689cf53b70d9b805701bee20d6e1fd345af",
         "agents/Reviewer.toml": "sha256:56936ec99f36873925f12247c9b159076b620e0707493c6b5ad8f1b543306e31",
-        "assets/agent-dashboard.html": "sha256:147dac7c1a3471e0554b9712507137aa8f9d743546f8d478a31a630bc83a6d9a",
-        "assets/readme/hero.svg": "sha256:3d295c9554315ac0831afa2ee312f7d3d56ee1ed077dd1221f890756b2d4446a",
-        "references/backends.md": "sha256:30256a538a23cdd5dc969c43b87412ea8b6ee41f6d849ef8b02659083f690a48",
-        "references/communication.md": "sha256:4b9f3f7717736959527b2b64f32fcdeb3f3312097dc4d7b9d584be5716707e6e",
-        "references/constraints.md": "sha256:228cf0cb1ea9895eb05a45f74eccb8ac1f2e5ff60aa628ad9e9d9f741f9313f2",
+        "assets/readme/hero.svg": "sha256:c76cb35a1f9f745f4635f575bcb1c137bbbd6a172781b204cd7a2fee89924a06",
         "references/default-sentinel.toml.example": "sha256:efb17dab35669dfda8cdae704f790e655c93ac9bc7706a974022a87d5fab2067",
-        "references/environment.md": "sha256:d5d5f6509531652c4fe87b6726dce51225cd8f0ade3c255cac80b932a4c0ef25",
-        "references/habits/README.md": "sha256:2bd7e45e46fdeb70140cbd3cb4a4a2a17e631f20d1e375c29b53d4dd0b117810",
-        "references/habits/teams.local.json": "sha256:1120fd81b3d1cfc4ce7137a931b1531e19fcb58a1904266762658baed67b70ff",
-        "references/habits.md": "sha256:254d884dd0411d29f0d92e5d5ee2130c71cb07c2359b4e67ea02d5c30600c6f1",
-        "references/kimi-mcp.md": "sha256:bb06d24a08ffca3f086e0a0dccf243f23e5f06eebd23a5104c734069ba0a6aa2",
-        "references/model-evidence.md": "sha256:04a4bdc3e29b8bd1a8b125840bb0c59d34732a15fe1105ebe8687f0eb587abc2",
-        "references/playbook.md": "sha256:619161e4a40d7450fcad3d9a6aef7599f0f4d2b1c59770672b1ab9568bb579e3",
-        "references/project-management.md": "sha256:1f83a65762a5acacba0782dd9b29ac4855a1cb7299f5d3fdab48487622d2d133",
-        "references/roles.md": "sha256:0d199a2b3fefe1f29a484dc3b3bfb5f9791cb7918a2408559cadb741f6220425",
-        "references/setup.md": "sha256:c2cf8fd8fad8a24780aadce8b8602c7332b533fd27a02b9792402c1b193d8f10",
-        "references/sops/_template.md": "sha256:997128dd00aab016fa449cf7c34abc1d94bbcbaab787af19224554b4fd3d295b",
-        "references/sops/handoff.md": "sha256:81abb0260be06cca2dc6fd2fda01b0cf0b72408ee27d7e7cb4ad6379d9547053",
-        "references/sops/index.md": "sha256:350ebf5b932f61a15d566151488ed9c43d13b3c06d1359ea0274deb6eacfa005",
-        "references/sops/vibecode.md": "sha256:cf7264082f8fbacb16cb3a4fd57b9cba3072cf9b1f9b01dca50b1538395a0d44",
-        "references/teams.example.json": "sha256:50e7cf86e783ffa8b9fe07cf6b8a141194665fb514016bd51ceb5452ad25f559",
-        "scripts/agent_dashboard.py": "sha256:8128263157e65f26d858f221f73a6e0643e5551a2b7e0403c773b5a2d24e6a07",
-        "scripts/check_handoff.py": "sha256:78706b19a2f6769ae02f92de74f334ef05f7f4759e24ef91065ba4d5a9337af8",
-        "scripts/ensure_agent_effort.py": "sha256:d23fb3df7a45a6163262e45f82da2a1151ca74622caa67455874e6cc85f10a6b",
-        "scripts/ensure_kimi_mcp.py": "sha256:9738f92a59e91cb26827f2e40f5beeca73295a965d07c57e219f43a019f5409f",
-        "scripts/preflight.py": "sha256:6444dcd7c31ac063e9c1f69fd47022e5d74f97ea975132ddbb2076adbc946b43",
-        "scripts/team_tools.py": "sha256:2bc1fda3cf676ecb6865e873fddec42abacddda14c5e16fb70e2c508ca6e0f10",
-        "SKILL.md": "sha256:4e43b1fb36cfb90370f1d2e93d6bc4abec19d92c9484eb2b0f0d10b04d91a1dd",
-        "tests/test_ensure_kimi_mcp.py": "sha256:36d26349dd83024d322d50fd4674f36a44dfd74a56559cfa2de7195f0e47e183",
-        "tests/test_team_tools.py": "sha256:82a722e887b4a86346d571a2ada5ce0e1dc7b0c138d4d95a8a47e2d3e71a3e55"
+        "references/environment.md": "sha256:ba93f7018d81419518ee0cef88fd6676315d85d996e97abe4a76c2a75db49ae2",
+        "references/habits.md": "sha256:14f96b38f9cd63a2b8b8fdd718e22e6c6db63186fbce3f920dd14bf15926e151",
+        "references/playbook.md": "sha256:9d75e162771514cbbdea27dccb48840aaeb58350b5d7e6e2b677a23ee8a7456e",
+        "references/setup.md": "sha256:50f21fc6999bf0c65587c228fd05f764eb43e340328f63df2fb486847ba1c7d7",
+        "SKILL.md": "sha256:f9dcd414570796a92859362b7ec56501c82c38842a313928263392bb0be7734a"
       }
     },
     {
@@ -415,43 +337,16 @@
         "label": "magpie 库",
         "root": "library",
         "rel": "wf-design",
-        "version": "0.0.1"
+        "url": "https://github.com/hayou2002/wf-design",
+        "version": "0.1.2"
       },
-      "recorded": "2026-12-04",
-      "uses": "车道 2/3：提供真实业务、内容和状态，接收视觉与交互契约；真实功能与数据回本流程",
-      "digest": "sha256:6b06dc7b29c1473f34f7394789a6a74729712cb1a4689bd349566cf53ac3584e",
-      "file_count": 76
-    },
-    {
-      "name": "wf-github-ops",
-      "mode": "reference",
-      "source": {
-        "kind": "github",
-        "repo": "hayou2002/wf-github-ops",
-        "subpath": "",
-        "commit": "",
-        "label": "magpie 库",
-        "root": "library",
-        "rel": "wf-github-ops",
-        "version": "0.0.2"
-      },
-      "recorded": "2026-12-04",
-      "uses": "车道 5：本地 git 整理、上传仓库与 Release；用户明确授权后执行",
-      "digest": "sha256:9c50c0a6ef5f2278640ea211d9899d01d899e453e6104f4ea4b8d8db6683a40d",
-      "files": {
-        "assets/readme/hero.svg": "sha256:c4017ab8a3169c75efe78a09103921272cb41899e1e2e5fd486dea36c33d8c1f",
-        "references/constraints.md": "sha256:00b0525400a3703d3718c9ebafe2771aaed5373e4fb5c13269c2713594bd7d60",
-        "references/environment.md": "sha256:9cef8a2c2281e2af0f102413316b9d56af141891da67ab73aebea7166fe8cdf4",
-        "references/habits.md": "sha256:bf59f1388c3cdda1f941e5d401fc1097ee304f8198cc453144bf49d02bad2560",
-        "references/playbook.md": "sha256:3c2434d1f6f62264da6057a826a96d3ba445d988d55af5893bfff874833970aa",
-        "scripts/gh_api.py": "sha256:ed9c74e8bb856ecda2fba80ed8ed7867825037306c4588a7460e6841fd2bea0c",
-        "scripts/gh_cli.py": "sha256:6cc199090e88d8ba82f4c9a874f853a3b075d57fbf90cc161e01f2c581e7d50e",
-        "scripts/repo_scan.py": "sha256:f366214db8e8990f44dddf37cdca862cdc455f3e0df9f0e0c50237b910622176",
-        "SKILL.md": "sha256:f69172e97a1c88ac0ca0ec3194b6c858221b9d2b575434649f17134cffea3ef6"
-      }
+      "recorded": "2026-12-12",
+      "uses": "阶段 3：网页、界面、交互与视觉方向；按“基础六步 + 分支 SOP + 12 项生产核心 + 4 项默认支持 + 按需增强”调用，真实功能与验收回本流程",
+      "digest": "sha256:75a6a91637d88e1d1b089810395167174073692bb55ffa0ad410240ef72affa1",
+      "file_count": 115
     }
   ],
-  "env_digest": "9ca8e849b68688daea3c0ddb379fe348c85379198b78804beb904de2dff83248",
+  "env_digest": "b3758dab7b140712429519d11eee69da8c18041f67d7cc92c38ded7b01186484",
   "scripts": [
     {
       "name": "run_checks",
@@ -545,9 +440,44 @@
       "date": "2026-12-04",
       "version": "0.0.1",
       "reason": "审阅盖章：2026-12-04 版本体系统一重置为 0.0.1；内容审阅沿用本轮结论"
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.0.2",
+      "reason": "重构为采访→对齐→看见→做小→验真→收口；补可体验物、用户亲手确认、改动预算、回滚验证、独立评审；新增 oil-research/oil-refactor，降级 project-map/arch-grower 仪式；子 Agent 改为主 Agent 按需调度"
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.0.2",
+      "reason": "审阅盖章：2026-12-12 重构：六步改为采访/对齐/看见/做小/验真/收口；补开工卡、可体验物、用户亲手确认、改动预算、回滚验证和独立评审；新增 oil-research/oil-refactor，project-map/arch-grower 降为按需；子 Agent 改为主 Agent 自主调度。独立审查缺口已并入，check --strict 与 validate 通过。"
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.0.3",
+      "reason": "允许主 Agent 在 T2 多工作流、跨天交接或上下文失控时自主升级 wf-agent-team；补子 Agent 场景分层、任务包和停止条件；移除 development-reference-library，git-ship/wf-github-ops 降为外部按需；补 Oil Book 多 Agent 参考"
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.0.3",
+      "reason": "审阅盖章：2026-12-12 0.0.3：wf-agent-team 改为按场景自主升级；补一次性子 Agent 与固定小队的分工、任务包、文件归属和停止条件；移除 development-reference-library，git-ship/wf-github-ops 降为外部按需；补 Oil Book 多 Agent 参考。check --strict 与 validate 通过。"
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.0.4",
+      "reason": "同步 wf-design 三层技能口径（12 项生产核心 + 4 项默认支持 + 按需增强）"
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.0.5",
+      "reason": "同步 wf-design 0.1.2：三层技能口径、DESIGN.md 沉淀、方向差异与独立截图复审；刷新依赖基线"
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.0.5",
+      "reason": "审阅盖章：2026-12-12 复核：wf-design 0.1.2 三层技能口径、DESIGN.md 沉淀、方向差异与独立截图复审已同步；依赖基线与环境清单已刷新"
     }
   ],
   "schema": 2,
-  "maker": "0.0.1",
-  "reviewed": "2026-12-04"
+  "maker": "0.0.6",
+  "reviewed": "2026-12-12"
 }

@@ -2,7 +2,7 @@
 
 > 由 wf-maker 生成，请勿手改；要改就改 `sources.json` 后重跑 `wf.py env`。
 
-更新时间：2026-12-06
+更新时间：2026-12-12
 
 ## 开工前自检
 
@@ -17,22 +17,19 @@
 
 | 技能 | 版本 | 关系 | 来源 | 安装方式 | 用途 |
 | --- | --- | --- | --- | --- | --- |
-| arch-grower | 3c8ab06bb286 | 引用 | GitHub Tobi1chi/arch-grower | npx --yes skills add Tobi1chi/arch-grower | 面改/大改:结构推演、契约、最小闭环、任务卡与架构看板 |
-| development-reference-library | 0.1.0 | 引用 | GitHub hayou2002/development-reference-library | npx --yes skills add hayou2002/development-reference-library | 步骤 4 与 T2：项目内无答案时按开发问题检索官方文档、聚合入口、Skill、MCP/CLI/API；不默认安装或配置服务 |
-| git-ship | 1.1.0 | 引用 | GitHub oil-oil/git-ship | npx --yes skills add oil-oil/git-ship | 车道 5:用户明确要走分支加 PR 再合并时(git-ship 1.1.0:限时等待 + MERGED 强校验) |
-| oil-bug-fix | 0.1.5 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-bug-fix | npx --yes skills add oil-oil/oil-dev-skills --skill oil-bug-fix | 车道 4 故障修复:复现、找根因、判个例/普遍、修源头、防再犯、汇报因果链 |
-| oil-code-review | 0.4.1 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-code-review | npx --yes skills add oil-oil/oil-dev-skills --skill oil-code-review | 车道 3 改完按风险评审;车道 4 复核修复;车道 5 合并前把关 |
-| oil-delegate | 0.6.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-delegate | npx --yes skills add oil-oil/oil-dev-skills --skill oil-delegate | 可选:跨 CLI 委派;Codex 内优先原生子 Agent |
-| oil-explore | 0.4.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-explore | npx --yes skills add oil-oil/oil-dev-skills --skill oil-explore | 底座 2 摸现场;车道 2/3/4 的只读盘点与可复用组件清单 |
-| oil-frontend | — | 引用 | GitHub oil-oil/oil-frontend | npx --yes skills add oil-oil/oil-frontend | 底座 4、车道 ②③：界面、交互与前端状态实现 |
-| oil-govern | 0.6.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-govern | npx --yes skills add oil-oil/oil-dev-skills --skill oil-govern | 车道 6:文档、测试分层、worktree 与分支看板治理;可定时巡检 |
-| oil-plan | 0.4.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-plan | npx --yes skills add oil-oil/oil-dev-skills --skill oil-plan | 底座 3 定档与边界;车道 2/3 的验收点、分步计划与合并门禁 |
-| project-map | 0.2.0 | 引用 | GitHub hayou2002/project-map | npx --yes skills add hayou2002/project-map | 大改开头/收口:按内容选配方和皮肤,把项目结构、进度、问题画给用户看 |
-| vibehub | — | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx --yes skills add oil-oil/vibe-hub-skill --skill vibehub | 步骤 1：表述模糊时把需求翻准；术语给一句人话解释并使用解析器返回的链接 |
-| webapp-testing | c82f95bc9d46 | 引用 | GitHub anthropics/skills › skills/webapp-testing | npx --yes skills add anthropics/skills --skill webapp-testing | 步骤 6：web 界面真浏览器验证（可选） |
-| wf-agent-team | 0.0.1 | 引用 | GitHub hayou2002/wf-agent-team | npx --yes skills add hayou2002/wf-agent-team | 显式启用：当前 Agent 原生固定队伍、中文阶段沟通、设计执行交接、项目档案与逐片审查；计划一次授权 |
-| wf-design | 0.0.1 | 引用 | GitHub hayou2002/wf-design | npx --yes skills add hayou2002/wf-design | 车道 2/3：提供真实业务、内容和状态，接收视觉与交互契约；真实功能与数据回本流程 |
-| wf-github-ops | 0.0.2 | 引用 | GitHub hayou2002/wf-github-ops | npx --yes skills add hayou2002/wf-github-ops | 车道 5：本地 git 整理、上传仓库与 Release；用户明确授权后执行 |
+| oil-bug-fix | 0.1.6 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-bug-fix | npx --yes skills add oil-oil/oil-dev-skills --skill oil-bug-fix | 专线 1：原因不明的缺陷先复现、查根因、修源头、回归 |
+| oil-code-review | 0.6.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-code-review | npx --yes skills add oil-oil/oil-dev-skills --skill oil-code-review | 阶段 5：非 trivial 改动、跨模块、高风险或禁改目录的独立审查，输出 PASS / NEEDS_CHANGES |
+| oil-delegate | 0.8.1 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-delegate | npx --yes skills add oil-oil/oil-dev-skills --skill oil-delegate | 可选：仅在用户明确要求跨 CLI 时委派；当前宿主优先原生子 Agent |
+| oil-explore | 0.6.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-explore | npx --yes skills add oil-oil/oil-dev-skills --skill oil-explore | 阶段 2：只读盘点仓库、调用链、可复用组件和真实测试命令 |
+| oil-frontend | 13ca80ddf1c10f80d1bf1b17c118a8f38c791bf2 | 引用 | GitHub oil-oil/oil-frontend | npx --yes skills add oil-oil/oil-frontend | 阶段 3/4：前端实现、状态、交互和真实数据对接 |
+| oil-govern | 0.8.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-govern | npx --yes skills add oil-oil/oil-dev-skills --skill oil-govern | 阶段 6 后或治理信号出现时：文档、测试分层、worktree 和分支治理；默认只报告 |
+| oil-plan | 0.6.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-plan | npx --yes skills add oil-oil/oil-dev-skills --skill oil-plan | 阶段 2：把现场事实做成方案、验收、非目标、风险和回滚；T1/T2 使用 |
+| oil-refactor | 0.1.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-refactor | npx --yes skills add oil-oil/oil-dev-skills --skill oil-refactor | 专线：只改内部结构、外部行为不变的零行为重构 |
+| oil-research | 0.1.0 | 引用 | GitHub oil-oil/oil-dev-skills › skills/oil-research | npx --yes skills add oil-oil/oil-dev-skills --skill oil-research | 阶段 2：仅当结论依赖仓外事实时查官方文档、版本记录、源码和一手资料 |
+| vibehub | 260e74549ab2d0415d727a2668de61bf730530ae | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx --yes skills add oil-oil/vibe-hub-skill --skill vibehub | 阶段 1：把口语需求翻准，给术语一句人话解释；不硬加教学 |
+| webapp-testing | c82f95bc9d46 | 引用 | GitHub anthropics/skills › skills/webapp-testing | npx --yes skills add anthropics/skills --skill webapp-testing | 阶段 5：web 界面真浏览器验证（可选） |
+| wf-agent-team | 0.1.4 | 引用 | GitHub hayou2002/wf-agent-team | npx --yes skills add hayou2002/wf-agent-team | T2 多工作流、跨天固定角色交接或单 Agent 上下文失控时自主升级；T0、同文件强耦合、严格串行不升级 |
+| wf-design | 0.1.2 | 引用 | GitHub hayou2002/wf-design | npx --yes skills add hayou2002/wf-design | 阶段 3：网页、界面、交互与视觉方向；按“基础六步 + 分支 SOP + 12 项生产核心 + 4 项默认支持 + 按需增强”调用，真实功能与验收回本流程 |
 
 ## 自定义配置
 
