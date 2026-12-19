@@ -1,29 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">wf-vibecode 工作流示意</title>
-  <desc id="hero-desc">需求说不清先翻成准话,再按 T0/T1/T2 分档动手;做完留下能验证的证据。</desc>
-  <rect width="1200" height="340" rx="24" fill="#F5FBF8"/>
-  <rect x="1" y="1" width="1198" height="338" rx="23" fill="none" stroke="#D6EDE2"/>
-  <rect x="72" y="56" width="196" height="30" rx="15" fill="#DDF2E9"/>
-  <text x="88" y="77" font-family="-apple-system, 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" letter-spacing="2" fill="#0F7A56">WORKFLOW SKILL</text>
-  <text x="70" y="150" font-family="-apple-system, 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="58" font-weight="700" fill="#0E1F18">wf-vibecode</text>
-  <text x="72" y="196" font-family="-apple-system, 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" fill="#4F6E62">能做小的就不做大,做完给证据</text>
-  <text x="72" y="242" font-family="-apple-system, 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#6E8B7F">需求说不清先翻准 · 先复用再发明 · 不覆盖你的改动</text>
-  <text x="72" y="272" font-family="-apple-system, 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#6E8B7F">改代码不等于允许 push、部署、花钱</text>
-
-  <g font-family="-apple-system, 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
-    <text x="632" y="92" font-size="18" fill="#6E8B7F">按风险分档,别把小事做成大工程</text>
-
-    <rect x="632" y="108" width="132" height="56" rx="14" fill="#DDF2E9" stroke="#9FD8C0"/>
-    <text x="660" y="143" font-size="20" fill="#0F7A56">T0 小改</text>
-
-    <rect x="632" y="176" width="264" height="56" rx="14" fill="#DDF2E9" stroke="#9FD8C0"/>
-    <text x="660" y="211" font-size="20" fill="#0F7A56">T1 单点功能</text>
-
-    <rect x="632" y="244" width="396" height="56" rx="14" fill="#0F7A56"/>
-    <text x="660" y="279" font-size="20" fill="#FFFFFF">T2 全流程</text>
-
-    <text x="1052" y="143" font-size="18" fill="#6E8B7F">直接改</text>
-    <text x="944" y="211" font-size="18" fill="#6E8B7F">一片 + 验证</text>
-    <text x="1052" y="279" font-size="18" fill="#6E8B7F">契约 + 回归</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">wf-vibecode</title><desc id="desc">开发工作流示例。断网记账，重启后核对消费笔数与金额。</desc>
+<defs><clipPath id="edge"><rect width="1200" height="400" rx="30"/></clipPath><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#103f36" opacity=".16"/></pattern></defs>
+<g clip-path="url(#edge)" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#103f36">
+<rect width="1200" height="400" rx="30" fill="#ecf6ee"/><path fill="url(#dots)" d="M596 0h604v400H596z"/>
+<g fill="#00765b"><path d="M61 58l17-10 17 10-17 10zM61 68l17 10 17-10v6L78 84 61 74z"/><text x="112" y="74" font-weight="700" font-size="21" letter-spacing="3">SOFTWARE DELIVERY</text></g>
+<text x="55" y="182" font-size="82" letter-spacing="-3" font-weight="700">wf-vibecode</text>
+<text x="61" y="246" font-size="36" font-weight="600">从一句想法，到可用的软件</text>
+<path d="M62 294H540" stroke="#103f36" opacity=".23"/><text x="62" y="344" font-size="25" fill="#00765b">功能设计　/　技术选型　/　真实验收</text>
+<rect x="641" y="36" width="501" height="329" rx="22" fill="#103f36"/><g fill="#bbf6ce"><circle cx="681" cy="78" r="7"/><text x="704" y="86" font-size="22">验收示例　/　离线记账</text></g>
+<path d="M671 109h440M671 260h440" stroke="#82ada1" stroke-dasharray="6 6"/><g fill="white" font-size="27"><text x="680" y="164">断网保存</text><text x="680" y="222">关闭后重开</text></g><g text-anchor="end" font-family="Consolas,monospace" fill="#d9f9b0" font-size="32"><text x="1100" y="164">¥ 28.00</text><text x="1100" y="222">¥ 28.00</text></g><path d="M680 309l10 10 19-23" stroke="#d9f9b0" stroke-width="5" fill="none"/><text x="731" y="319" fill="white" font-size="28" font-weight="600">仍然只有一笔</text>
+</g></svg>
