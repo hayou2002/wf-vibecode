@@ -9,7 +9,7 @@
 不做清理、不装依赖、不碰 git。
 
 退出码：0（通过）/ 1（命中：有检查失败）/ 2（跑不动：目录或用法不对）。
-单项「跑不了」（工具没装）不算失败，按 0 走，结论行里说明。
+请求执行但缺工具或未找到检查时返回 2，不能宣称验证通过。
 最后验证：2026-11-14，list / run（未确认）/ 目录错误三条路径实测。
 """
 
@@ -86,13 +86,7 @@ def detect(root: Path) -> list:
         for want in ("test", "lint", "check", "build"):
             if want in targets:
                 found.append({"name": f"make:{want}", "command": f"make {want}", "source": "Makefile"})
-    agents = root / "AGENTS.md"
-    if agents.is_file():
-        text = read_text(agents)
-        hits = re.findall(r"(?m)^\s*[-*]\s*`([^`\n]{4,120})`", text)
-        commands = [item for item in hits if re.match(r"^[a-zA-Z]", item) and " " in item]
-        for item in commands[:5]:
-            found.append({"name": f"agents:{item.split()[0]}", "command": item, "source": "AGENTS.md"})
+    # 文档中的示例只供阅读，不进入自动执行列表。
     seen = set()
     unique = []
     for item in found:
@@ -123,9 +117,9 @@ def run_one(item: dict, root: Path, timeout: int) -> dict:
     started = time.time()
     try:
         proc = subprocess.run(
-            item["command"],
+            item["command"].split(),
             cwd=str(root),
-            shell=True,
+            shell=False,
             capture_output=True,
             text=True,
             errors="replace",
@@ -162,14 +156,14 @@ def cmd_list(args) -> int:
     if not items:
         print("没认出这个项目自带的检查命令。")
         print("先看它的 AGENTS.md、README 和 CI 配置，用项目自己的命令跑，不要套用记忆里的。")
-        print("结论：通过（退出码 0：没认出检查命令）")
+        print("未验证（只列清单，未找到可识别的检查）")
         return 0
     print(f"{root} 里认到这些检查：")
     width = max(len(item["name"]) for item in items)
     for item in items:
         print(f"  {item['name']:<{width}}  {item['command']}   （来自 {item['source']}）")
     print("\n确认后再执行：加 --yes。")
-    print(f"结论：通过（退出码 0：认出 {len(items)} 项检查，待确认执行）")
+    print(f"未执行（只列清单，认出 {len(items)} 项检查，待确认执行）")
     return 0
 
 
@@ -183,14 +177,14 @@ def cmd_run(args) -> int:
         items = [item for item in items if item["name"] == args.only]
     if not items:
         print("没有要跑的检查。先用 `list` 看看认到了什么。")
-        print("结论：通过（退出码 0：没有要跑的检查）")
-        return 0
+        print("未验证，没有要跑的检查")
+        return 2
     if not args.yes:
         print("这会真的执行下面的命令：")
         for item in items:
             print(f"  {item['command']}")
         print("\n确认没问题就加 --yes 再跑一次。")
-        print("结论：通过（退出码 0：已列出待执行，加 --yes 才真的跑）")
+        print("未执行，核实命令后用 --yes 执行")
         return 0
     results = [run_one(item, root, args.timeout) for item in items]
     failed = [item for item in results if item["exit_code"] not in (0, None)]
@@ -203,7 +197,7 @@ def cmd_run(args) -> int:
                 indent=2,
             )
         )
-        return 1 if failed else 0
+        return 1 if failed else (2 if skipped else 0)
     for item in results:
         if item.get("skipped"):
             state = "跑不了"
@@ -218,8 +212,11 @@ def cmd_run(args) -> int:
     print("把上面这些命令和退出码写进交付说明，就是这次的真实验证证据。")
     if failed:
         print(f"结论：命中（退出码 1：失败 {len(failed)} 项）")
+    elif skipped:
+        print("验证不完整，有检查无法运行")
+        return 2
     else:
-        print(f"结论：通过（退出码 0：通过 {len(results) - len(skipped)} 项，跑不了 {len(skipped)} 项）")
+        print(f"通过 {len(results)} 项")
     return 1 if failed else 0
 
 

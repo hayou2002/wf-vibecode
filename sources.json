@@ -1,11 +1,170 @@
 {
   "workflow": "wf-vibecode",
-  "title": "日常 Vibe Coding",
-  "route": "写代码、加功能、改行为、修 bug",
+  "title": "全程软件开发与项目维护",
+  "route": "从想法到软件交付、写代码、修故障、升级维护与项目写作",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "sources": [
+    {
+      "name": "blast-radius",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "cursor/plugins",
+        "subpath": "pstack/skills/blast-radius",
+        "commit": "37a77f767cd0a409a746e00bff005f6a9166d218",
+        "root": "library",
+        "rel": "blast-radius",
+        "label": "GitHub",
+        "url": "https://github.com/cursor/plugins"
+      },
+      "uses": "跨模块或升级时核对受影响的真实调用者",
+      "recorded": "2026-12-20",
+      "digest": "sha256:c42e04355ef9a4730a0fc9538cd385d916f0dde1fae6a6b6bdd640a66cbf54d9",
+      "files": {
+        "SKILL.md": "sha256:995aa236b0c84ef7a6196d1a4abceefeac4ebcbdeae557ef9d679d5eb8882204"
+      },
+      "observed": {
+        "upstream": "bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "cursor/plugins",
+          "pstack/skills/blast-radius"
+        ]
+      }
+    },
+    {
+      "name": "codebase-design",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "mattpocock/skills",
+        "subpath": "skills/engineering/codebase-design",
+        "url": "https://github.com/mattpocock/skills",
+        "root": "library",
+        "rel": "codebase-design",
+        "label": "Magpie Library",
+        "version": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      },
+      "recorded": "2026-12-20",
+      "uses": "按问题由 references/expert-routing.md 调用原版",
+      "digest": "sha256:a7e7a649c23739880cd79746f25ad007f8945106476bb28099f3953197998ad1",
+      "files": {
+        "agents/openai.yaml": "sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f",
+        "DEEPENING.md": "sha256:f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
+        "DESIGN-IT-TWICE.md": "sha256:c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a",
+        "SKILL.md": "sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2"
+      },
+      "observed": {
+        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+        "checked_at": "2026-12-20",
+        "installed": "",
+        "origin": [
+          "commit",
+          "mattpocock/skills",
+          "skills/engineering/codebase-design"
+        ]
+      }
+    },
+    {
+      "name": "create-verification-skill",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "cursor/plugins",
+        "subpath": "pstack/skills/create-verification-skill",
+        "commit": "37a77f767cd0a409a746e00bff005f6a9166d218",
+        "root": "library",
+        "rel": "create-verification-skill",
+        "label": "GitHub",
+        "url": "https://github.com/cursor/plugins"
+      },
+      "uses": "重复验收时参考项目级验证方法",
+      "recorded": "2026-12-20",
+      "digest": "sha256:e3bf5fc77a05b2eb061a786b5b1ed72ceb01384bc54b44e666917a217c32aea1",
+      "files": {
+        "references/feature-map-example/create-note.md": "sha256:ca170daf8d458e230534028f38c77162e69bb2cd0d08fbd63650519773a8ca54",
+        "references/feature-map-example/README.md": "sha256:9f75fc7925f811327c9cbc3d4c152117381ea32517dc7acc1f63f6f0879b6f31",
+        "references/feature-map-example/search.md": "sha256:4354bea1d267938804f57febea2e729207981e537699a6df819cb86fbf83fe8f",
+        "SKILL.md": "sha256:106cd3c3edb1409989629da69186fcc1f06f26f9b645eb11b380489b75c5b86e"
+      },
+      "observed": {
+        "upstream": "c49b37a2c0e7bede60a71ad7322e3f12c337a3da",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "cursor/plugins",
+          "pstack/skills/create-verification-skill"
+        ]
+      }
+    },
+    {
+      "name": "domain-modeling",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "mattpocock/skills",
+        "subpath": "skills/engineering/domain-modeling",
+        "url": "https://github.com/mattpocock/skills",
+        "root": "library",
+        "rel": "domain-modeling",
+        "label": "Magpie Library",
+        "version": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      },
+      "recorded": "2026-12-20",
+      "uses": "按问题由 references/expert-routing.md 调用原版",
+      "digest": "sha256:bc76814245d70034ab06024affc52ff3069e44b5e49ceca334deba8b63313307",
+      "files": {
+        "ADR-FORMAT.md": "sha256:76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4",
+        "agents/openai.yaml": "sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
+        "GLOSSARY-FORMAT.md": "sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6",
+        "SKILL.md": "sha256:d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092"
+      },
+      "observed": {
+        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+        "checked_at": "2026-12-20",
+        "installed": "",
+        "origin": [
+          "commit",
+          "mattpocock/skills",
+          "skills/engineering/domain-modeling"
+        ]
+      }
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "mattpocock/skills",
+        "subpath": "skills/engineering/improve-codebase-architecture",
+        "url": "https://github.com/mattpocock/skills",
+        "root": "library",
+        "rel": "improve-codebase-architecture",
+        "label": "Magpie Library",
+        "version": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      },
+      "recorded": "2026-12-20",
+      "uses": "按问题由 references/expert-routing.md 调用原版",
+      "digest": "sha256:832170f6ff14cbdd6e1ef6e87ce6a9d348687400e669b52f9ef95ea9aaf055e8",
+      "files": {
+        "agents/openai.yaml": "sha256:c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1",
+        "HTML-REPORT.md": "sha256:deb066baae18bfb513f42895e3a805e3937720cb7966b4f41923055f69abc6b4",
+        "SKILL.md": "sha256:8617e4fe3fcbf5d5bcdd21999165cf72573c25b61e545779c84acdd76c8309f2"
+      },
+      "observed": {
+        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+        "checked_at": "2026-12-20",
+        "installed": "",
+        "origin": [
+          "commit",
+          "mattpocock/skills",
+          "skills/engineering/improve-codebase-architecture"
+        ]
+      }
+    },
     {
       "name": "oil-bug-fix",
       "mode": "reference",
@@ -27,6 +186,17 @@
         "evals/evals.json": "sha256:535d499aa5eabbc23c4d18233b564c9f9abfcd9a7262b7ab0668e2ec4de0ea1a",
         "references/root-cause-methods.md": "sha256:0f3ac55a472cd2c479fa259ff6d956886ff69e92ec7e6c6ee29902184ddd38e3",
         "SKILL.md": "sha256:795fb96c46bb984356f277f3477fa7303caed94e5c5f0d8b04e3c8eb6ea1ed14"
+      },
+      "observed": {
+        "installed": "0.1.6",
+        "installed_at": "2026-12-20",
+        "upstream": "d911ea9ef26bf53b7c16e12786bd5704a6fa58c6",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-dev-skills",
+          "skills/oil-bug-fix"
+        ]
       }
     },
     {
@@ -51,6 +221,17 @@
         "scripts/review_helper.py": "sha256:c146e040972c7f17280c5cb5296c1fd4a9cdc0c3efbc34d295039e0ea3045ef6",
         "SKILL.md": "sha256:60309f7444e592406a6d36ac902a500baa766aa4881cc18d15140a91e006f65d",
         "tests/test_review_helper.py": "sha256:b092d885954f8ea89fe6ea7cbe72de99657875b51ed26e90cf0bcd5ddfa03f30"
+      },
+      "observed": {
+        "installed": "0.6.0",
+        "installed_at": "2026-12-20",
+        "upstream": "f27d042afea561b67231034894e18c2b568d4b25",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-dev-skills",
+          "skills/oil-code-review"
+        ]
       }
     },
     {
@@ -81,6 +262,17 @@
         "scripts/delegate.py": "sha256:8a5ff94c095d508f741df2e999b2a1def44bf9c0821c4815441fb64c106dd561",
         "SKILL.md": "sha256:495b80104f78495bca6a696c2f7fd5899d67e3af92a5f06b32f0f9faa68c2296",
         "tests/test_delegate.py": "sha256:638ded227dcb0662d3a6e6f0d166e9e9e99afddaea9a0d003cd89e7c1a06d025"
+      },
+      "observed": {
+        "installed": "0.8.1",
+        "installed_at": "2026-12-20",
+        "upstream": "c0fb1021dc4bb074e5b12dfb490ec52c2c3c0920",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-dev-skills",
+          "skills/oil-delegate"
+        ]
       }
     },
     {
@@ -107,6 +299,17 @@
         "SKILL.md": "sha256:842456ef6924dd9e42692362dc96637c44d4840ae15a233ee73b3deb7fc0de09",
         "tests/test_preferences.py": "sha256:a0cdb242e26bff67e974df0bb412c488fb5c6296c3c7bf8e90924909b29fae2b",
         "tests/test_repo_map.py": "sha256:f6896e0980018ce4468c705bed78f985fcb6e1dc1ee30499a6bfc7bf12884bfc"
+      },
+      "observed": {
+        "installed": "0.6.0",
+        "installed_at": "2026-12-20",
+        "upstream": "d911ea9ef26bf53b7c16e12786bd5704a6fa58c6",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-dev-skills",
+          "skills/oil-explore"
+        ]
       }
     },
     {
@@ -116,33 +319,42 @@
         "kind": "github",
         "repo": "oil-oil/oil-frontend",
         "subpath": "",
-        "commit": "",
+        "commit": "5dfe51eacc47b1f890e2b2c81f4d3c258c431d61",
         "label": "magpie 库",
         "root": "library",
         "rel": "oil-frontend",
-        "url": "https://github.com/oil-oil/oil-frontend",
-        "version": "13ca80ddf1c10f80d1bf1b17c118a8f38c791bf2"
+        "url": "https://github.com/oil-oil/oil-frontend"
       },
-      "recorded": "2026-12-12",
+      "recorded": "2026-12-20",
       "uses": "阶段 3/4：前端实现、状态、交互和真实数据对接",
-      "digest": "sha256:c06f3f53ac2fc532875a7e644bcba6d202cd01824a7f3c77088137b3799c518c",
+      "digest": "sha256:35ff51c402b2c2364bd69ef6f758287d90edbfc6ab405173877b0bb8eec0b6ea",
       "files": {
         "agents/openai.yaml": "sha256:445f72090d9209a6d471dff60c6ff57aec5a7014d3332b6dbfb5849259f22de8",
         "assets/readme/source/hero-prompt.txt": "sha256:5be87563b50b4e45f0417b123e80e76933ee4feeedc9d1f0e1a617f5f2f5acc6",
         "assets/readme/source/hero-subject.png": "sha256:60d6dfe716fa92a8f5f4be277127e761500a9f0c70b1cff70725b78d00a79076",
         "evals/evals.json": "sha256:315923b5a4d28a48fb6ac08096b883d6113ac78837b1fe9d80e7d4c68e39723e",
-        "evals/triggers.json": "sha256:717eb923fff4dccd679152b2bb51f45814cbc4578e9383e8fd3265ee69855f72",
+        "evals/triggers.json": "sha256:691227847ca8736799cee4cc309015a243628a077cf5e4454f0a362080faa42b",
         "references/automation-contract.md": "sha256:8c738af132f0a9078763f18a1e7d72a9ce84198ee89d5235abc2403143aefa15",
         "references/component-contract.md": "sha256:8045255df6d70b73872ef3e9b7cf722e0774f71d63c6e868234f261c5584e9b8",
+        "references/loading-performance-contract.md": "sha256:8b0bbc4036e7dda5558c5e0db20470f9703112cc464df774ca8ef3918449490e",
         "references/motion-performance-contract.md": "sha256:ff57beafd1ba1efe3420a28f28d5ad4cff515312dfa02e86e109219af7cb7256",
         "references/overlay-contract.md": "sha256:a36d6b5c09049633e3e167cfcad88c536ff09327b2810bf7cfb19d62fcbb40e0",
         "references/scope-and-state-integrity-contract.md": "sha256:79d9b3c3f71fea58594e4fe37528ceedf7bb29a89de5321a27c050f74c1967ae",
-        "references/state-and-loading-contract.md": "sha256:85650d017185cb30c6dc803fa4478dfab0e10a40f596cdc4d653a5a91f9930c1",
+        "references/state-and-loading-contract.md": "sha256:5a9cd1e6372094590e3094e738c0db81a0f7c15cac67bef09693c925da9e2082",
         "references/style-implementation-contract.md": "sha256:89fe5b9e2812b9c5506739eaba21ebaf5f95b28943277fa7acc68adc4be7b0d5",
         "scripts/audit_layout.js": "sha256:b8f6c92c61aa50337e9a269054c79b90a1c4a1813873fa209870061695e4a110",
         "scripts/check_layout.mjs": "sha256:b54bb32870b164274d46bea44b4526447849195bc93ed9fe6671bfd04a73acae",
         "scripts/recommend_once.py": "sha256:c0f2b51064f2395288c307c694ec633e92138d90d1ed20e1ed75ec7bf88f6089",
-        "SKILL.md": "sha256:dc9970b222a2a1f1c82bc92f5a86b4121f74951a3bfd27c953cc7b54eb74274f"
+        "SKILL.md": "sha256:4e2bece6536d9be492a919ca6fa690c094fe032cb878d6e3f29b5af77b49db26"
+      },
+      "observed": {
+        "upstream": "5dfe51eacc47b1f890e2b2c81f4d3c258c431d61",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-frontend",
+          ""
+        ]
       }
     },
     {
@@ -169,6 +381,17 @@
         "scripts/audit_repo.py": "sha256:7b9384a00d2a91bb06dedf917b88d2d592c975fc443866bfdfe04c1fb4e34557",
         "SKILL.md": "sha256:d64f18d14af82853bdc506a07f979c1bf18f2a15174b5e8c567c89d7f8f00292",
         "tests/test_audit_repo.py": "sha256:a25bd8dff2990ec6a0d313295c1e70ea2a30ffbd790d707122917592b444a47d"
+      },
+      "observed": {
+        "installed": "0.8.0",
+        "installed_at": "2026-12-20",
+        "upstream": "d911ea9ef26bf53b7c16e12786bd5704a6fa58c6",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-dev-skills",
+          "skills/oil-govern"
+        ]
       }
     },
     {
@@ -185,14 +408,25 @@
         "url": "https://github.com/oil-oil/oil-dev-skills",
         "version": "0.6.0"
       },
-      "recorded": "2026-12-12",
+      "recorded": "2026-12-20",
       "uses": "阶段 2：把现场事实做成方案、验收、非目标、风险和回滚；T1/T2 使用",
-      "digest": "sha256:bb29439784436e2083139c07502fad142a5c3b1032e58f9d2f4ef28ca68c090a",
+      "digest": "sha256:6b6092dced7035d501b21d78eed9e881d524fb9bef528d8835815e6085c95e22",
       "files": {
         "references/plan-rubric.md": "sha256:1d264ebf4f5d4d4dd3d29e074fbe2cf8be58058f34be1d53b04ebd32f2fba05a",
         "references/subagent-mode.md": "sha256:d8343ad23bf4acd1a979ffa125f5b668a6dbdb2647251468080f64d263fe6137",
         "scripts/preferences.py": "sha256:0c5d48eb6714bfb57fc0d8ffe1431fc509d484748583d8863bc8d23eee66ed6d",
-        "SKILL.md": "sha256:a959926832955d8649fe4f83d481907e43a791b0eff1ad7a9d994026d1459a5c"
+        "SKILL.md": "sha256:a5a2f7736124fb0f5ba90fedfe4c298ff3367885b7fb26aa3ba4c8cf9722dac6"
+      },
+      "observed": {
+        "installed": "0.6.0",
+        "installed_at": "2026-12-20",
+        "upstream": "f27d042afea561b67231034894e18c2b568d4b25",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-dev-skills",
+          "skills/oil-plan"
+        ]
       }
     },
     {
@@ -217,6 +451,17 @@
         "scripts/refactor_diff.py": "sha256:16471c510fa053625155d9aeff3b360b436214dd547dd0612401d51f421c52ad",
         "SKILL.md": "sha256:66f09d4c68af177299b71fb440595f32628cc257df2ef30168ad787ab62f98b5",
         "tests/test_refactor_check.py": "sha256:f78538edea930951523fb1072c9aea9b0c38e506acf760b710c8964f18d5d950"
+      },
+      "observed": {
+        "installed": "0.1.0",
+        "installed_at": "2026-12-20",
+        "upstream": "d911ea9ef26bf53b7c16e12786bd5704a6fa58c6",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-dev-skills",
+          "skills/oil-refactor"
+        ]
       }
     },
     {
@@ -242,6 +487,283 @@
         "scripts/preferences.py": "sha256:0c5d48eb6714bfb57fc0d8ffe1431fc509d484748583d8863bc8d23eee66ed6d",
         "SKILL.md": "sha256:ae071b7ced17e6b1c3d5c6c703f4cfc8db5b7bb2b3b63b2fc5046f2e2e919ac4",
         "tests/test_preferences.py": "sha256:6e0f0bd7011fe9122d1f6ebb9720cf510ebac096a1fb74e404e9e629f615583d"
+      },
+      "observed": {
+        "installed": "0.1.0",
+        "installed_at": "2026-12-20",
+        "upstream": "0cdd4814f45ff73e0bd67c74257acaef15e9486d",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-dev-skills",
+          "skills/oil-research"
+        ]
+      }
+    },
+    {
+      "name": "oil-tone",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "oil-oil/oil-tone",
+        "subpath": "skills/oil-tone",
+        "url": "https://github.com/oil-oil/oil-tone",
+        "root": "library",
+        "rel": "oil-tone",
+        "label": "GitHub",
+        "commit": "d40d7eaffcf64672a0c740e7b70449a54bc5d34b"
+      },
+      "uses": "用户文案和项目文章",
+      "recorded": "2026-12-20",
+      "digest": "sha256:a7f9480e4405e084023aa262a6bd083d76977eb33ff723b35e962721a0c9bda1",
+      "files": {
+        "agents/openai.yaml": "sha256:bfa517852281b0de7d999938a99137fbd07d4517f558395919cdb8dc5d9e372b",
+        "scripts/tone_lint.py": "sha256:bc2f3d7981ecbd8a0420169d07464ef4bd30f6020bda05ea1cede82ac09ae5df",
+        "SKILL.md": "sha256:71acde3cc4f5b80cecf9e35a779c458df213787cea3e1c64629936d706a5e8bf"
+      },
+      "observed": {
+        "upstream": "d40d7eaffcf64672a0c740e7b70449a54bc5d34b",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-tone",
+          "skills/oil-tone"
+        ]
+      }
+    },
+    {
+      "name": "oil-write",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "oil-oil/oil-write",
+        "subpath": "skills/oil-write",
+        "url": "https://github.com/oil-oil/oil-write",
+        "root": "library",
+        "rel": "oil-write",
+        "label": "GitHub",
+        "commit": "f1c7b12567d384656d2a771d9092f152948bc0eb",
+        "version": "0.1.0"
+      },
+      "uses": "需要作者经历时采访",
+      "recorded": "2026-12-20",
+      "digest": "sha256:7c2a83512c789b65d3adf6603bab9054be8500093f016cef023fd986ec7d56c8",
+      "files": {
+        "references/interview.md": "sha256:9a4b35b88c02a87d0c1ef91bd51598b0be1cde3c7d91c9d681f9cdca099d599f",
+        "references/outline.md": "sha256:1023f9652c385e7720c022e568c1ef55888bce1a5a8e732b358d639b16b502a8",
+        "SKILL.md": "sha256:4f68f58aaae3463b797f9819bd7fd032bbc1ce26f0354f7c0255ca2617745b1d"
+      },
+      "observed": {
+        "installed": "0.1.0",
+        "installed_at": "2026-12-20",
+        "upstream": "dab563eff367294800421e356e543c5f9418aad3",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/oil-write",
+          "skills/oil-write"
+        ]
+      }
+    },
+    {
+      "name": "pathfinder",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "liliMozi/pathfinder",
+        "subpath": "",
+        "commit": "14da9de11aa55bf9411c5a56f6df053f7a9622a9",
+        "root": "library",
+        "rel": "pathfinder",
+        "label": "Magpie Library",
+        "url": "https://github.com/liliMozi/pathfinder"
+      },
+      "uses": "陌生业务领域查关键区分和常见误区",
+      "recorded": "2026-12-20",
+      "digest": "sha256:a95ac695134c9ab6d8847281e97a24ee704a295eb0b6216804d32c0608a0d690",
+      "observed": {
+        "upstream": "",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "liliMozi/pathfinder",
+          ""
+        ]
+      },
+      "file_count": 73
+    },
+    {
+      "name": "project-architect",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "ersinkoc/project-architect",
+        "subpath": "",
+        "url": "https://github.com/ersinkoc/project-architect",
+        "root": "library",
+        "rel": "project-architect",
+        "label": "Magpie Library",
+        "version": "1.1.0"
+      },
+      "recorded": "2026-12-20",
+      "uses": "按问题由 references/expert-routing.md 调用原版",
+      "digest": "sha256:3872be07ef84440a73b0114ff3f6cad72aedebc8beae184b051ea157d3b09ee0",
+      "files": {
+        "plugin.json": "sha256:53613a2829ef643a0237d93c00db013c8eb95fa95a27519a8ade54362f642f3b",
+        "references/agent-prompt.md": "sha256:3d2b04961951625298d7ee255e53d875bc49a294bd1e2a07e81515150cfbd94d",
+        "references/branding-guide.md": "sha256:85708432fbdfba719c9cc3aa6e2e2e61e93478ea2a38d3537a22facdeecb744e",
+        "references/design-patterns.md": "sha256:6d249cd7366b2293579fe3bce425c5e98ae75b8816fb3c3e03fcc18130166010",
+        "references/elicitation-guide.md": "sha256:4531b2584f93870ad56b41a82599de8520eefc4483420993060f64ff72253f96",
+        "references/implementation-guide.md": "sha256:89d7b2f0809cbd4adc6e8c5bea671f52b0f99825fd750846da7520f103c35cc2",
+        "references/specification-guide.md": "sha256:b16fc32497efa930c55ee4c9ae457ec749663fdacf4df4b3fcee627b59c5cc7a",
+        "references/tasks-guide.md": "sha256:91d5d5b958d890754a4f91cf8ffe3f645b697d6b1bebf0e10cef243b62c7b6f6",
+        "references/tech-stacks.md": "sha256:8046e2d58e12731a54056959d6abb22056f986330560acbaf2209f6a81238dc6",
+        "SKILL.md": "sha256:8e253a88a4561732512047e4fe548b5c620fca12fed6d6af8cb7e3e0de1ff497"
+      },
+      "observed": {
+        "upstream": "220653ca9a0c47f8bf3f0c2cc35f9faf688e4169",
+        "checked_at": "2026-12-20",
+        "installed": "1.1.0",
+        "origin": [
+          "commit",
+          "ersinkoc/project-architect",
+          ""
+        ]
+      }
+    },
+    {
+      "name": "reframe",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "cursor/plugins",
+        "subpath": "pstack/skills/reframe",
+        "commit": "37a77f767cd0a409a746e00bff005f6a9166d218",
+        "root": "library",
+        "rel": "reframe",
+        "label": "Magpie Library",
+        "url": "https://github.com/cursor/plugins"
+      },
+      "uses": "需求与做法冲突时重新定义问题",
+      "recorded": "2026-12-20",
+      "digest": "sha256:719e52d70ca84870a498d225c74b59b78fe3c68c6e141643d3034972843b469c",
+      "files": {
+        "SKILL.md": "sha256:9720bfca62cb09c1b27b718ac823d970c39f1f65d3019bb0acb26c6ed9648329"
+      },
+      "observed": {
+        "upstream": "",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "cursor/plugins",
+          "pstack/skills/reframe"
+        ]
+      }
+    },
+    {
+      "name": "tech-stack-evaluator",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "alirezarezvani/claude-skills",
+        "subpath": "engineering-team/skills/tech-stack-evaluator",
+        "url": "https://github.com/alirezarezvani/claude-skills",
+        "root": "library",
+        "rel": "tech-stack-evaluator",
+        "label": "Magpie Library",
+        "version": "40b19f35dbeb989f87fae219f700cbc7af635a61"
+      },
+      "recorded": "2026-12-20",
+      "uses": "按问题由 references/expert-routing.md 调用原版",
+      "digest": "sha256:d6074123fcd4dccab92e77e21c599aac9f1a9ee0c5fbf64c4e653c5c9ec8cfd5",
+      "files": {
+        "assets/expected_output_comparison.json": "sha256:8ef4ddb3095e2f6a1bf03ac08e1ea7f345d960facd00b6064b101b9875a16cf0",
+        "assets/sample_input_structured.json": "sha256:c53ac8ed82ce02646d86e43476fe51cecbeb9d6055f428464703e64da5885017",
+        "assets/sample_input_tco.json": "sha256:c1748e2805d6dae5430bef37b0c0906f0e19df168ed153734938fe323ee50ae7",
+        "assets/sample_input_text.json": "sha256:86f94c682225411c2dac3ce89d0d23b2ec8e683623f5d6767ba8016928c14ff0",
+        "references/examples.md": "sha256:4c8aff167d53c42ade4b007e21761f5dbca1d042f4d5acd024798382666ef11d",
+        "references/metrics.md": "sha256:d9cb65a46bb3e41e25f03206e11e8270eecc78016987079f6d24e70a708435ed",
+        "references/workflows.md": "sha256:308bcee3786a160eff67e6ee93f3207d284600dcb552b2b15b542e47f501723e",
+        "scripts/ecosystem_analyzer.py": "sha256:4b6ff3c0f6e29d1c1edc1886abff98fbad8a70716a721af835356336bb1bf4e2",
+        "scripts/format_detector.py": "sha256:0df7dc8fd5dfe4ce8c4eb964d0c63f00590c20ebb1296419e9bc9997e149bced",
+        "scripts/migration_analyzer.py": "sha256:acdacce2d54ade06ae6230e19638d74c706d9c5e8620bbd42dce7c76dbbe7790",
+        "scripts/report_generator.py": "sha256:07e94126bd655bfe30a7fac7b46b4b6aca356aad75bf7d7f4e670feb362ccdd1",
+        "scripts/security_assessor.py": "sha256:0b498feeb302332978a2498c7a83de1a4b362eaba39ff598e07595e610359590",
+        "scripts/stack_comparator.py": "sha256:bd56d8776c5bbd6b7c7827b83facfbf26893ad28097febc5725fed45feae4cf4",
+        "scripts/tco_calculator.py": "sha256:55221bb79cb06c7890074beb08b4d59a38e2c3d4835495de230446272e065677",
+        "SKILL.md": "sha256:20084dc9686afb30696ca8b588915b342146fbdc2fa3fab75fb8ff85106e0283"
+      },
+      "observed": {
+        "upstream": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+        "checked_at": "2026-12-20",
+        "installed": "",
+        "origin": [
+          "commit",
+          "alirezarezvani/claude-skills",
+          "engineering-team/skills/tech-stack-evaluator"
+        ]
+      }
+    },
+    {
+      "name": "to-spec",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "mattpocock/skills",
+        "subpath": "skills/engineering/to-spec",
+        "url": "https://github.com/mattpocock/skills",
+        "root": "library",
+        "rel": "to-spec",
+        "label": "Magpie Library",
+        "version": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      },
+      "recorded": "2026-12-20",
+      "uses": "按问题由 references/expert-routing.md 调用原版",
+      "digest": "sha256:0c8091282d345dc163cbfce99dfdeee719c7baab1ce36a8c80987a99bef7661f",
+      "files": {
+        "agents/openai.yaml": "sha256:1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb",
+        "SKILL.md": "sha256:43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088"
+      },
+      "observed": {
+        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+        "checked_at": "2026-12-20",
+        "installed": "",
+        "origin": [
+          "commit",
+          "mattpocock/skills",
+          "skills/engineering/to-spec"
+        ]
+      }
+    },
+    {
+      "name": "to-tickets",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "mattpocock/skills",
+        "subpath": "skills/engineering/to-tickets",
+        "url": "https://github.com/mattpocock/skills",
+        "root": "library",
+        "rel": "to-tickets",
+        "label": "Magpie Library",
+        "version": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      },
+      "recorded": "2026-12-20",
+      "uses": "按问题由 references/expert-routing.md 调用原版",
+      "digest": "sha256:37cfe3d12ae96a90b2a99d29011a1e14446ef6a4957b148b217b53a90e08b79c",
+      "files": {
+        "agents/openai.yaml": "sha256:21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090",
+        "SKILL.md": "sha256:d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1"
+      },
+      "observed": {
+        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+        "checked_at": "2026-12-20",
+        "installed": "",
+        "origin": [
+          "commit",
+          "mattpocock/skills",
+          "skills/engineering/to-tickets"
+        ]
       }
     },
     {
@@ -252,7 +774,7 @@
         "repo": "oil-oil/vibe-hub-skill",
         "subpath": "skills/vibehub",
         "commit": "",
-        "label": "magpie 库",
+        "label": "Magpie Library",
         "root": "library",
         "rel": "vibehub",
         "url": "https://github.com/oil-oil/vibe-hub-skill",
@@ -266,6 +788,15 @@
         "scripts/vibehub.mjs": "sha256:eaffe5b44b401bbb186e452a4df69fa8781db42dc9cfb40515db976f45fa1203",
         "SKILL.md": "sha256:51587bb757227f9653106d6db10e77bd12740f4d22de604759a957f1bc024e86",
         "vibehub.config.json": "sha256:d1ec9be8d2037ba1400757fdd732fd9e793757cc51ddc59cfd5c1f2de3e50457"
+      },
+      "observed": {
+        "upstream": "260e74549ab2d0415d727a2668de61bf730530ae",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "oil-oil/vibe-hub-skill",
+          "skills/vibehub"
+        ]
       }
     },
     {
@@ -292,6 +823,15 @@
         "LICENSE.txt": "sha256:bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
         "scripts/with_server.py": "sha256:b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd",
         "SKILL.md": "sha256:51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2"
+      },
+      "observed": {
+        "origin": [
+          "commit",
+          "anthropics/skills",
+          "skills/webapp-testing"
+        ],
+        "upstream": "b9e19e6f44773509fbdd7001d77ff41a49a486c1",
+        "checked_at": "2026-12-20"
       }
     },
     {
@@ -306,11 +846,11 @@
         "root": "library",
         "rel": "wf-agent-team",
         "url": "https://github.com/hayou2002/wf-agent-team",
-        "version": "0.1.4"
+        "version": "0.0.3"
       },
-      "recorded": "2026-12-12",
-      "uses": "T2 多工作流、跨天固定角色交接或单 Agent 上下文失控时自主升级；T0、同文件强耦合、严格串行不升级",
-      "digest": "sha256:0eda418b77ba35f40c86711ad13e8d50c797cd0c35b710c7714514a2ebd24836",
+      "recorded": "2026-12-20",
+      "uses": "复杂项目按需协作，版本与文件按本机副本核对",
+      "digest": "sha256:d4bbeda2e53a01e78f87c651a64104cba7e5bf67a0c322c36dbac6075f4b1171",
       "files": {
         "agents/Designer.toml": "sha256:e74d93a6c03d6591ce0d641e5c45d1d2e4045615f33a94c8e93043bbec31a115",
         "agents/Executor.toml": "sha256:98155129c1c318681fa2d66f7eaf70ddc4ed24e0eae6ccbbd1e0f8e0f51c8c06",
@@ -321,9 +861,20 @@
         "references/default-sentinel.toml.example": "sha256:efb17dab35669dfda8cdae704f790e655c93ac9bc7706a974022a87d5fab2067",
         "references/environment.md": "sha256:ba93f7018d81419518ee0cef88fd6676315d85d996e97abe4a76c2a75db49ae2",
         "references/habits.md": "sha256:14f96b38f9cd63a2b8b8fdd718e22e6c6db63186fbce3f920dd14bf15926e151",
-        "references/playbook.md": "sha256:9d75e162771514cbbdea27dccb48840aaeb58350b5d7e6e2b677a23ee8a7456e",
+        "references/playbook.md": "sha256:841bd762a5a82a795f06c1c137baa7079a3d79f5a6c80c9ffa13ffd2b245580b",
         "references/setup.md": "sha256:50f21fc6999bf0c65587c228fd05f764eb43e340328f63df2fb486847ba1c7d7",
-        "SKILL.md": "sha256:f9dcd414570796a92859362b7ec56501c82c38842a313928263392bb0be7734a"
+        "SKILL.md": "sha256:e8b99dbf12b4dcf5dce6d795a6b42a57ae29d1db041054cfc71f9dd4148aa499"
+      },
+      "observed": {
+        "installed": "0.0.3",
+        "installed_at": "2026-12-20",
+        "upstream": "bdab479718b93bd94e1b88972b0b27b6e70de25e",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "hayou2002/wf-agent-team",
+          ""
+        ]
       }
     },
     {
@@ -333,20 +884,75 @@
         "kind": "github",
         "repo": "hayou2002/wf-design",
         "subpath": "",
-        "commit": "",
+        "commit": "635878f201de4234f880f143753755cdc00ab573",
         "label": "magpie 库",
         "root": "library",
         "rel": "wf-design",
         "url": "https://github.com/hayou2002/wf-design",
-        "version": "0.1.2"
+        "version": "0.2.3"
       },
-      "recorded": "2026-12-12",
-      "uses": "阶段 3：网页、界面、交互与视觉方向；按“基础六步 + 分支 SOP + 12 项生产核心 + 4 项默认支持 + 按需增强”调用，真实功能与验收回本流程",
-      "digest": "sha256:75a6a91637d88e1d1b089810395167174073692bb55ffa0ad410240ef72affa1",
-      "file_count": 115
+      "recorded": "2026-12-20",
+      "uses": "按需交接产品、视觉、交互、文案和动效，工程交付与验收回本流程",
+      "digest": "sha256:52d93b8e7eec7d874037fa4db7448442837d07adca020836cad472562ca96946",
+      "file_count": 3651,
+      "observed": {
+        "installed": "0.2.3",
+        "installed_at": "2026-12-20",
+        "upstream": "635878f201de4234f880f143753755cdc00ab573",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "hayou2002/wf-design",
+          ""
+        ]
+      }
+    },
+    {
+      "name": "wf-github-ops",
+      "mode": "reference",
+      "source": {
+        "kind": "github",
+        "repo": "hayou2002/wf-github-ops",
+        "subpath": "",
+        "version": "0.0.3",
+        "root": "library",
+        "rel": "wf-github-ops",
+        "label": "GitHub",
+        "url": "https://github.com/hayou2002/wf-github-ops"
+      },
+      "uses": "已授权的版本管理和分发",
+      "recorded": "2026-12-20",
+      "digest": "sha256:c0806c6327039e8566dcf83020e6dc1d136a38d2ab93902f25d77bc1a3e04001",
+      "files": {
+        "assets/readme/hero.svg": "sha256:66ace250ceaa266bdfababa716a6ad9da52db0f56765ba156d452c6a8287aba6",
+        "references/constraints.md": "sha256:f946d052d7f665358891d432f32983827973ec32b863af28bb92aebc9c40f0e4",
+        "references/daily-git.md": "sha256:28b94df2a5a623963cbf621bf706d20aea37893fa1d20826dbc3550c56b31c46",
+        "references/environment.md": "sha256:0d839a31c24faecf7edeb8d7b1d7e34972bd9ba01957910780dbd139f5e95e40",
+        "references/habits.md": "sha256:c45f04176fe0ab843f5874deb39bf9b524a795c4ac539ec3504dbbd0b1fd48f4",
+        "references/hero.md": "sha256:3ae5a320460795ee9e29eecb11c892a8b5693cddb82043a8c85161aeccfe8ef3",
+        "references/playbook.md": "sha256:d28c43906cddf6898bea274c534ffa851e18acd264251c4a77a9a5bb6b2f6f36",
+        "scripts/check_deps.py": "sha256:5c9b1b08bcf2bd808bf182730395d19361fcb7ce7f9134ea4d9b0d0a55b88bb2",
+        "scripts/check_hero_svg.py": "sha256:e095ce92172937bf945729696fa949bcaacc6eefcb22303d035f8611325fe93a",
+        "scripts/gh_api.py": "sha256:ed9c74e8bb856ecda2fba80ed8ed7867825037306c4588a7460e6841fd2bea0c",
+        "scripts/gh_cli.py": "sha256:6cc199090e88d8ba82f4c9a874f853a3b075d57fbf90cc161e01f2c581e7d50e",
+        "scripts/repo_scan.py": "sha256:d76487793e5ac34607f70fcb0d6957c5ac48a8a572fad1a02e760d8b369a980d",
+        "SKILL.md": "sha256:b5f74d643b4925f3c1cdfddaa2d2ac8e02b69e2a8b8808288e3496504049a4d3",
+        "tests/test_repo_scan.py": "sha256:fb0ffec7952b7af35c66b9e9f06b3ad9b0e82e479e41d4a0fea6628b465f36d3"
+      },
+      "observed": {
+        "installed": "0.0.3",
+        "installed_at": "2026-12-20",
+        "upstream": "bf6d8d275ae5b63fd03d4662142625229e72deee",
+        "checked_at": "2026-12-20",
+        "origin": [
+          "commit",
+          "hayou2002/wf-github-ops",
+          ""
+        ]
+      }
     }
   ],
-  "env_digest": "b3758dab7b140712429519d11eee69da8c18041f67d7cc92c38ded7b01186484",
+  "env_digest": "a79fd164ef03e4270b9ffbfb66721003b60d01cae2d3fa4bd7135c34a6235b28",
   "scripts": [
     {
       "name": "run_checks",
@@ -354,9 +960,9 @@
       "kind": "helper",
       "lang": "python",
       "entry": "scripts/run_checks.py",
-      "test": "",
+      "test": "tests/test_project.py",
       "target": "",
-      "last_verified": "2026-11-14"
+      "last_verified": "2026-12-20"
     },
     {
       "name": "arch",
@@ -378,6 +984,16 @@
       "test": "",
       "target": "",
       "last_verified": "2026-12-06"
+    },
+    {
+      "name": "project",
+      "purpose": "只读识别工程与接手线索",
+      "kind": "detector",
+      "lang": "python",
+      "entry": "scripts/project.py",
+      "test": "tests/test_project.py",
+      "target": "",
+      "last_verified": "2026-12-20"
     }
   ],
   "history": [
@@ -480,9 +1096,39 @@
       "date": "2026-12-12",
       "version": "0.0.6",
       "reason": "补充 T2 多模型四步、Spec 未实测与旧结论失效、后台静默测试、发布配置与启动兜底、分支看板、上下文成本止损"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.0.7",
+      "reason": "从想法到交付维护的全程指导，16 类路线、未知项目生成、同等专业标准、只读识别、开发助手及写作模板"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.0.8",
+      "reason": "功能设计成为与界面和美术并列的核心；设计与开发共享领域术语、专业标准与可验证规则；按需路由原版能力"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.0.9",
+      "reason": "按问题调用已登记原版专家技能，统一 Design/Vibecode 功能规则、退款口径与架构交接"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.0.10",
+      "reason": "将开发助手提示升级为可执行的 wf-vibecode 路由契约，补齐设计协作、专家技能分流、验证和权限边界"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.0.11",
+      "reason": "开发角色支持规划总控、亲自执行、协作主控三模式，并按授权和上下文选择"
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.0.12",
+      "reason": "统一助手直接使用和协作使用的职责、定点授权与验收"
     }
   ],
   "schema": 2,
-  "maker": "0.0.6",
-  "reviewed": "2026-12-12"
+  "maker": "0.0.9",
+  "reviewed": "2026-12-20"
 }
