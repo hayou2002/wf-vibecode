@@ -4,7 +4,7 @@
   "route": "从想法到软件交付、写代码、修故障、升级维护与项目写作",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "sources": [
     {
       "name": "blast-radius",
@@ -197,7 +197,10 @@
           "oil-oil/oil-dev-skills",
           "skills/oil-bug-fix"
         ]
-      }
+      },
+      "dependency": "conditional",
+      "route_role": "故障专线",
+      "required": true
     },
     {
       "name": "oil-code-review",
@@ -232,7 +235,10 @@
           "oil-oil/oil-dev-skills",
           "skills/oil-code-review"
         ]
-      }
+      },
+      "dependency": "core",
+      "route_role": "独立审查",
+      "required": true
     },
     {
       "name": "oil-delegate",
@@ -272,7 +278,10 @@
           "oil-oil/oil-dev-skills",
           "skills/oil-delegate"
         ]
-      }
+      },
+      "dependency": "optional",
+      "route_role": "跨 CLI 委派",
+      "required": false
     },
     {
       "name": "oil-explore",
@@ -309,7 +318,10 @@
           "oil-oil/oil-dev-skills",
           "skills/oil-explore"
         ]
-      }
+      },
+      "dependency": "core",
+      "route_role": "项目探索",
+      "required": true
     },
     {
       "name": "oil-frontend",
@@ -426,7 +438,10 @@
           "oil-oil/oil-dev-skills",
           "skills/oil-plan"
         ]
-      }
+      },
+      "dependency": "core",
+      "route_role": "方案与验收",
+      "required": true
     },
     {
       "name": "oil-refactor",
@@ -461,7 +476,10 @@
           "oil-oil/oil-dev-skills",
           "skills/oil-refactor"
         ]
-      }
+      },
+      "dependency": "conditional",
+      "route_role": "重构专线",
+      "required": true
     },
     {
       "name": "oil-research",
@@ -581,8 +599,8 @@
       "recorded": "2026-12-20",
       "digest": "sha256:a95ac695134c9ab6d8847281e97a24ee704a295eb0b6216804d32c0608a0d690",
       "observed": {
-        "upstream": "",
-        "checked_at": "2026-12-20",
+        "upstream": "14da9de11aa55bf9411c5a56f6df053f7a9622a9",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "liliMozi/pathfinder",
@@ -650,8 +668,8 @@
         "SKILL.md": "sha256:9720bfca62cb09c1b27b718ac823d970c39f1f65d3019bb0acb26c6ed9648329"
       },
       "observed": {
-        "upstream": "",
-        "checked_at": "2026-12-20",
+        "upstream": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "cursor/plugins",
@@ -796,7 +814,10 @@
           "oil-oil/vibe-hub-skill",
           "skills/vibehub"
         ]
-      }
+      },
+      "dependency": "core",
+      "route_role": "需求术语识别",
+      "required": true
     },
     {
       "name": "webapp-testing",
@@ -831,7 +852,10 @@
         ],
         "upstream": "b9e19e6f44773509fbdd7001d77ff41a49a486c1",
         "checked_at": "2026-12-20"
-      }
+      },
+      "dependency": "conditional",
+      "route_role": "真实页面验收",
+      "required": true
     },
     {
       "name": "wf-agent-team",
@@ -865,16 +889,19 @@
         "SKILL.md": "sha256:e8b99dbf12b4dcf5dce6d795a6b42a57ae29d1db041054cfc71f9dd4148aa499"
       },
       "observed": {
-        "installed": "0.0.3",
-        "installed_at": "2026-12-20",
-        "upstream": "bdab479718b93bd94e1b88972b0b27b6e70de25e",
-        "checked_at": "2026-12-20",
+        "installed": "0.0.5",
+        "installed_at": "2026-12-23",
+        "upstream": "42896bce7bab2671c399ccee922874e17ada47d7",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "hayou2002/wf-agent-team",
           ""
         ]
-      }
+      },
+      "dependency": "conditional",
+      "route_role": "协作分流",
+      "required": true
     },
     {
       "name": "wf-design",
@@ -895,16 +922,19 @@
       "digest": "sha256:52d93b8e7eec7d874037fa4db7448442837d07adca020836cad472562ca96946",
       "file_count": 3651,
       "observed": {
-        "installed": "0.2.3",
-        "installed_at": "2026-12-20",
-        "upstream": "635878f201de4234f880f143753755cdc00ab573",
-        "checked_at": "2026-12-20",
+        "installed": "0.2.14",
+        "installed_at": "2026-12-23",
+        "upstream": "177a197df75fcb33d71fdbcb24318948dd462cfb",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "hayou2002/wf-design",
           ""
         ]
-      }
+      },
+      "dependency": "conditional",
+      "route_role": "设计分流",
+      "required": true
     },
     {
       "name": "wf-github-ops",
@@ -939,10 +969,10 @@
         "tests/test_repo_scan.py": "sha256:fb0ffec7952b7af35c66b9e9f06b3ad9b0e82e479e41d4a0fea6628b465f36d3"
       },
       "observed": {
-        "installed": "0.0.3",
-        "installed_at": "2026-12-20",
-        "upstream": "bf6d8d275ae5b63fd03d4662142625229e72deee",
-        "checked_at": "2026-12-20",
+        "installed": "0.0.4",
+        "installed_at": "2026-12-23",
+        "upstream": "ae8f09ab0a48c216c284513b0b55ec23e1678da5",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "hayou2002/wf-github-ops",
@@ -951,7 +981,7 @@
       }
     }
   ],
-  "env_digest": "a79fd164ef03e4270b9ffbfb66721003b60d01cae2d3fa4bd7135c34a6235b28",
+  "env_digest": "1000c1b311edca69cada11ce7bcd9ec83b339e2ceda1c757da36dc4fcee169e0",
   "scripts": [
     {
       "name": "run_checks",
@@ -1135,6 +1165,11 @@
       "date": "2026-12-22",
       "version": "0.0.14",
       "reason": "按既定方案内化 Oil 工程方法，保留六步主线与 T0/T1/T2，补五项判断、状态归属、同源根因排查、A/B/C 行为锁定、范围对照、增量复审和质量基线；公开包移除本机习惯与环境清单"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "0.0.15",
+      "reason": "恢复公共 environment 与 habits，登记核心和条件性依赖及安装状态门槛"
     }
   ],
   "schema": 2,

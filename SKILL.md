@@ -3,7 +3,7 @@ name: wf-vibecode
 description: "从想法到可用软件和长期维护。想做产品、评估方案、接手项目、写代码、加功能、修故障、打包、更新、迁移或写项目文档时使用。主动引导非专业用户，按项目组合开发指南，按风险验证。小改直通。不用于纯视觉创作、通用写作或单独 Git 操作。"
 license: MIT
 metadata:
-  version: "0.0.14"
+  version: "0.0.15"
 ---
 
 # 从想法到长期维护
@@ -104,7 +104,7 @@ T2 或高风险改动可以使用 `wf-agent-team`。角色是职责，不是固�
 
 执行时先过 [constraints.md](references/constraints.md) 的六条：意图确认、证据才算完成、高风险先停、不碰用户改动、一次只做一小片、清理可恢复。违反任一条，这次就不算做完。
 
-通用工程方法、失败处理和验收边界见 [constraints.md](references/constraints.md)、[playbook.md](references/playbook.md) 和 [dependencies.md](references/dependencies.md)。宿主的个人习惯、模型偏好和本机映射不随公开工作流分发。
+通用工程方法、失败处理和验收边界见 [constraints.md](references/constraints.md)、[playbook.md](references/playbook.md) 和 [habits.md](references/habits.md)。公共依赖与首次配置见 [environment.md](references/environment.md) 和 [dependencies.md](references/dependencies.md)。宿主的个人习惯、模型偏好和本机映射不随公开工作流分发。
 
 ## 验证与证据
 
@@ -150,6 +150,6 @@ py -3 <技能目录>/scripts/run_checks.py list <项目>
 - 负责组织打包、签名、发布与维护并核实结果。优先使用项目已有工具，确认渠道、费用、密钥归属及授权。无发布授权交本地产物。小改不走全流程。
 - 上游只在 macOS 实测，Windows 兼容情况见 [system-map.md](references/system-map.md)。
 - 详细步骤、档位、模板和两条专线见 [playbook.md](references/playbook.md)。
-- 公开能力类别和适配边界见 [dependencies.md](references/dependencies.md)。具体安装方式、模型、权限和宿主映射由当前环境或私人配置管理。
+- 公共依赖、安装方式和首次配置见 [environment.md](references/environment.md) 与 [dependencies.md](references/dependencies.md)。具体模型、权限和宿主映射由当前环境或私人配置管理。
 - 从零开发的数据、权限、秘密、预览和回滚清单见 [product-delivery.md](references/product-delivery.md)。
 - 长期项目治理、Spec 状态、测试分层和发布闭环见 [project-governance.md](references/project-governance.md)。
