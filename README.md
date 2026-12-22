@@ -4,7 +4,7 @@
 
 **用日常语言说出你想做的软件。** `wf-vibecode` 帮开发助手判断该复用什么、怎样选技术栈、先做哪一部分，以及用什么结果证明它能用。新项目、已有代码、故障修复和后续升级都能从当前阶段开始。
 
-**v0.0.13** · [安装](#安装) · [试一个需求](#试一个需求) · [开发助手](#开发助手) · [专家技能路由](references/expert-routing.md) · [验收样例](evals/behavior.md)
+**v0.0.14** · [安装](#安装) · [试一个需求](#试一个需求) · [开发助手](#开发助手) · [可选能力参考](references/expert-routing.md) · [验收样例](evals/behavior.md)
 
 ## 安装
 
@@ -12,7 +12,7 @@
 npx skills add hayou2002/wf-vibecode
 ```
 
-也可以从 GitHub Releases 下载 `wf-vibecode-0.0.13.zip`，解压后把 `wf-vibecode/` 放入宿主的技能目录。工作流按任务读取其他技能，来源与安装条件见[环境清单](references/environment.md)。
+也可以从 GitHub Releases 下载对应版本的压缩包，解压后把 `wf-vibecode/` 放入宿主的技能目录。工作流按问题读取可选能力，公开能力类别见[依赖说明](references/dependencies.md)。
 
 ## 试一个需求
 
@@ -59,7 +59,7 @@ npx skills add hayou2002/wf-vibecode
 | 已有决定要写成规格或拆成任务 | `to-spec`、`to-tickets` |
 | 模块边界模糊、重复出现维护问题 | `codebase-design`、`improve-codebase-architecture` |
 
-[路由表](references/expert-routing.md)说明每项技能何时介入。普通小改无需加载全部资料。
+[可选能力参考](references/expert-routing.md)说明不同问题可以借鉴哪些专业能力。它不会自动串联技能，普通小改无需加载全部资料。
 
 ## 接手续建与验证
 

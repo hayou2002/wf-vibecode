@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | 0 路由 | 全局 `AGENTS.md` 里的 `wf-router` 段：命中场景就先读对应工作流 | wf-maker 生成，人工确认 |
 | 1 工作流 | `wf-vibecode`、`wf-design`、`wf-github-ops`、`wf-maker` 等 | 每个 wf- 自己 |
-| 2 零件 | `vibehub`、`oil-explore`、`oil-research`、`oil-plan`、`oil-frontend`、`oil-code-review`、`oil-refactor`、`oil-bug-fix`、`oil-govern`、`oil-delegate`、`webapp-testing` | Oil 上游仓库 + 本机宿主；发布工作流另走 `git-ship` / `wf-github-ops` |
+| 2 可选能力 | `vibehub`、`oil-explore`、`oil-research`、`oil-plan`、`oil-frontend`、`oil-code-review`、`oil-refactor`、`oil-bug-fix`、`oil-govern`、`oil-delegate`、`webapp-testing` | 上游技能和当前宿主按需提供；发布另走 `git-ship` / `wf-github-ops` |
 | 3 项目契约 | 项目 `AGENTS.md` 的 `oil-dev` 小节、`docs/术语表.md`、`docs/决策.md`、Spec、`DESIGN.md` | 项目自己 |
 | 4 宿主能力 | 当前 Agent 原生子 Agent、shell、真实浏览器、安装包测试环境 | 宿主/本机提供 |
 
@@ -52,23 +52,23 @@
 
 ## 升级后的接线清单
 
-1. 用 magpie 更新技能，或把上游 `skills/<name>` 覆盖到 `~/.config/magpie/library/skills/<name>`。
+1. 使用当前宿主的正式技能管理入口更新能力，不把本机绝对路径写入公开文件。
 2. 跑技能自带测试：`py -3 -m unittest discover -s <skill>/tests -p "test_*.py"`。
-3. 重新登记依赖，让 `sources.json` 的摘要更新：`py -3 wf.py link wf-vibecode <skill> --mode reference --uses "..."`。
-4. 刷新环境清单：`py -3 wf.py env wf-vibecode`。
-5. 校验工作流：`py -3 wf.py check wf-vibecode --strict` 与 `py -3 wf.py validate wf-vibecode`。
-6. 用一个真实小任务走一遍，确认采访、方向、验证和停点都接得上。
+3. 重新登记公开依赖，让 `sources.json` 的摘要更新。
+4. 校验公开工作流的引用、链接和版本信息。
+5. 用一个真实小任务走一遍，确认采访、方向、验证和停点都接得上。
+6. 宿主专属配置另存于本机或私人资产，不随公开仓库发布。
 
 ## 已知缺口
 
 - 上游 Oil 技能主要在 macOS 验证，Windows/Linux 需要实机复核。
 - 本机 PATH 里可能只有 `dsh`，没有 `codex`/`claude`；跨 CLI 前先确认 runner。
-- `oil-refactor` 的行级搬移识别需要 Git 2.19+；它目前以路径引用登记，若宿主技能列表未显示，按 `environment.md` 的路径直接读它的 `SKILL.md`。
+- `oil-refactor` 的行级搬移识别需要 Git 2.19+。宿主未提供时标记未验证，不根据历史安装记录推断可用。
 - 定时治理还没装成自动化；`oil-govern` 支持巡检，但默认只报告，不自动删改。
 - 没有真实设备或外部账号时，L3 只能标「未验证」，不能写成功。
 
 ## 维护备注
 
-- 依赖技能的来源、版本与安装方式以 `sources.json` 和 `environment.md` 为准；不要在本文件重复抄版本号。
+- 公开能力类别与适配边界以 `dependencies.md` 为准。来源和版本记录在 `sources.json`，具体安装与宿主映射由当前环境管理。
 - 本工作流的硬约束在 [constraints.md](constraints.md)；新增规则前先看它是否已被某条覆盖，避免越加越多。
 - `project-map` 和 `arch-grower` 不再是主流程依赖；只有用户明确要求画结构或做架构推演时，才临时调用，不再默认生成项目图。

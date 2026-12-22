@@ -2,7 +2,7 @@
 
 立项、首次接手缺少选型依据的项目、约束发生实质变化时使用。普通功能先查既有决定，在原架构内交付。讨论阶段只给判断，获准实施后才写项目文件或做小样。
 
-先按[专项路由](../expert-routing.md)核对功能约束。比较真实候选时读取 tech-stack-evaluator 原版，跨层立项按需读取 project-architect。
+先按[可选能力参考](../expert-routing.md)核对功能约束。比较真实候选时读取 tech-stack-evaluator 原版，跨层立项按需读取 project-architect。
 
 ## 从使用场景推到一套组合
 
