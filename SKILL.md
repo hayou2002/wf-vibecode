@@ -3,7 +3,7 @@ name: wf-vibecode
 description: "从想法到可用软件和长期维护。想做产品、评估方案、接手项目、写代码、加功能、修故障、打包、更新、迁移或写项目文档时使用。主动引导非专业用户，按项目组合开发指南，按风险验证。小改直通。不用于纯视觉创作、通用写作或单独 Git 操作。"
 license: MIT
 metadata:
-  version: "0.0.15"
+  version: "0.0.16"
 ---
 
 # 从想法到长期维护
@@ -32,16 +32,16 @@ metadata:
 | 步骤 | 做什么 | 做到才算过 | 常用技能 |
 | --- | --- | --- | --- |
 | 1 采访 | 用用户的话问清谁用、场景、最痛什么、底线、怎样算好 | 用户认得出开工卡；未知项有归宿 | `vibehub` |
-| 2 对齐 | 看仓库、查事实、定边界、写人看得懂的方案和验收 | 路径和命令已核实；验收可演示；取舍和回滚已确认 | `oil-explore`、`oil-plan`；仅需仓外事实时用 `oil-research` |
-| 3 看见 | 先用可体验物对齐方向：单页 HTML、可点击原型或最小真实样例 | 用户选了方向，或明确说「你定」；可运行 | `wf-design`、`oil-frontend` |
+| 2 对齐 | 看仓库、查事实、定边界、写人看得懂的方案和验收。规则、状态或交互未定时，先与 `wf-design` 定义它们，再冻结技术方案 | 路径和命令已核实；验收可演示；取舍和回滚已确认 | `oil-explore`、`oil-plan`、按需 `wf-design`；仅需仓外事实时用 `oil-research` |
+| 3 看见 | 对仍未定的体验方向做可体验物：单页 HTML、可点击原型或最小真实样例。规则已在第 2 步定下时，复用结论，不重复确认 | 用户选了方向，或明确说「你定」；可运行 | `wf-design`、`oil-frontend` |
 
 | 步骤 | 做什么 | 做到才算过 | 常用技能 |
 | --- | --- | --- | --- |
 | 4 做小 | 先做一条端到端能用的纵向切片；复用优先；不顺手扩大 | 能跑、能演示；diff 对得上验收和改动预算 | `oil-frontend` |
-| 5 验真 | 跑分层检查、真实操作和独立评审；每条结论对一条证据 | 关键路径有证据；非 trivial 改动有独立评审或明确缺口 | `run_checks.py`、`oil-code-review`、`webapp-testing` |
+| 5 验真 | 跑分层检查、真实操作和独立评审；每条结论对一条证据 | 关键路径有证据；非 T0 改动有独立评审，无法完成时明确缺口，不得以自查替代 | `run_checks.py`、`oil-code-review`、`webapp-testing` |
 | 6 收口 | 看最终 diff；说清能用什么、改了什么、验了什么、没做什么 | 用户知道怎么用、哪里还没好、下一步是什么 | `git-ship`、`wf-github-ops`（授权后）；治理信号出现时才用 `oil-govern` |
 
-T0 小改走 1→4→5→6；T1/T2 覆盖适用判据，方向明确不重复出样。裁剪不跳过安全、数据和回归检查。
+T0 小改走 1→4→5→6；T1/T2 覆盖适用判据，规则和方向已经明确时复用既有结论，不重复确认或出样。裁剪不跳过安全、数据、回归和非 T0 独立审查。
 路径决定做法，阶段判据不可跳过；裁剪只减少细节，不跳过意图、安全和回归。
 
 ## 三种档位 + 五项判断
@@ -124,7 +124,7 @@ py -3 <技能目录>/scripts/run_checks.py list <项目>
 
 - 能用程序判断的验收项写成脚本或测试；不要让模型手工扫大批文件证明。
 - UI 改动真打开、真点关键路径；web 界面可挂 `webapp-testing`。
-- 非 trivial 改动在合并或交付前用 `oil-code-review`；需要干净视角时新开只读子 Agent，不让写代码的同一上下文自审。
+- 非 T0 改动在合并或交付前用 `oil-code-review` 或等价的干净上下文独立审查，不让写代码的同一上下文自审。
 - 新界面或大改在方向阶段做 1～2 轮独立截图评审就够了，不无限循环烧 Token。
 - 依赖真实服务但没有凭据、网络或环境时，标「未验证」；不伪造成功，不把 mock 说成真实集成。
 
@@ -138,18 +138,8 @@ py -3 <技能目录>/scripts/run_checks.py list <项目>
 
 跨天或跨里程碑的工作在 `docs/` 留 Spec、决策和开发日志；Spec 要写日期、状态、「本期不做」、可执行验收和「未实测」项。旧结论被推翻时在当前文档显式写「以最新决定为准，替代上方旧建议」，不让旧方案复活；文档过期比没有文档更危险，定期交 `oil-govern` 巡检。
 
-## 与其他工作流
+## 与其他工作流和边界
 
-- 功能取舍、规则、状态或交互未定时，选型前与 `wf-design` 共定行为，纯后台也适用。按[可选能力参考](references/expert-routing.md)选择解决当前未知问题的专业能力，不自动串联上游技能。开发负责实现与验证，设计按同一规则复核体验。
-- 本地 Git、上传和 Release 交 `wf-github-ops`；明确分支、PR、合并走 `git-ship`。部署仍须单独授权。
-- 办公文档、学习材料交 `wf-office`、`learning-material-design`；学习过程交 `wf-study`。
-- 同一阶段只由一个业务工作流主责；交接时写清输入、返回产物和验收人。
+规则、状态或交互未定时，选型前与 `wf-design` 共定行为。按[可选能力参考](references/expert-routing.md)按需选择专业能力，不自动串联上游技能。开发负责实现与验证，设计负责复核体验。Git、上传和 Release 交 `wf-github-ops`，明确分支、PR、合并走 `git-ship`，部署仍须单独授权。办公文档交 `wf-office` 与 `learning-material-design`，学习过程交 `wf-study`。同一阶段只由一个业务工作流主责，交接写清输入、返回产物和验收人。
 
-## 边界
-
-- 负责组织打包、签名、发布与维护并核实结果。优先使用项目已有工具，确认渠道、费用、密钥归属及授权。无发布授权交本地产物。小改不走全流程。
-- 上游只在 macOS 实测，Windows 兼容情况见 [system-map.md](references/system-map.md)。
-- 详细步骤、档位、模板和两条专线见 [playbook.md](references/playbook.md)。
-- 公共依赖、安装方式和首次配置见 [environment.md](references/environment.md) 与 [dependencies.md](references/dependencies.md)。具体模型、权限和宿主映射由当前环境或私人配置管理。
-- 从零开发的数据、权限、秘密、预览和回滚清单见 [product-delivery.md](references/product-delivery.md)。
-- 长期项目治理、Spec 状态、测试分层和发布闭环见 [project-governance.md](references/project-governance.md)。
+负责组织打包、签名、发布与维护并核实结果，优先使用项目已有工具，确认渠道、费用、密钥归属及授权。无发布授权交本地产物，小改不走全流程。上游只在 macOS 实测，Windows 兼容情况见 [system-map.md](references/system-map.md)。详细步骤见 [playbook.md](references/playbook.md)，公共依赖见 [environment.md](references/environment.md) 与 [dependencies.md](references/dependencies.md)，交付清单见 [product-delivery.md](references/product-delivery.md)，长期治理见 [project-governance.md](references/project-governance.md)。

@@ -21,7 +21,7 @@
 | 结论依赖仓外资料 | `oil-research` | 一手来源、置信度、对选择的影响和停止理由 |
 | 原因未知的故障 | `oil-bug-fix` | 复现、根因、同源范围、修复和回归证据 |
 | 只改内部结构 | `oil-refactor` | 行为基线、A/B/C 分类和等价验证 |
-| 完成非 T0 或高风险改动 | `oil-code-review` | 范围核对、问题位置、快测证据和 PASS / NEEDS_CHANGES |
+| 完成非 T0 改动 | `oil-code-review` 或干净上下文独立审查 | 范围核对、问题位置、快测证据和 PASS / NEEDS_CHANGES |
 | 质量基线或长期维护出现信号 | `oil-govern` | 只读治理报告和可执行的改进项 |
 | 用户明确要求跨 CLI | `oil-delegate` | 外部执行结果、工具边界和原始证据 |
 
