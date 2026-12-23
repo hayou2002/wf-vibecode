@@ -27,7 +27,7 @@
       },
       "observed": {
         "upstream": "bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "cursor/plugins",
@@ -58,8 +58,8 @@
         "SKILL.md": "sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2"
       },
       "observed": {
-        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-        "checked_at": "2026-12-20",
+        "upstream": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
+        "checked_at": "2026-12-23",
         "installed": "",
         "origin": [
           "commit",
@@ -92,7 +92,7 @@
       },
       "observed": {
         "upstream": "c49b37a2c0e7bede60a71ad7322e3f12c337a3da",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "cursor/plugins",
@@ -123,8 +123,8 @@
         "SKILL.md": "sha256:d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092"
       },
       "observed": {
-        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-        "checked_at": "2026-12-20",
+        "upstream": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+        "checked_at": "2026-12-23",
         "installed": "",
         "origin": [
           "commit",
@@ -155,8 +155,8 @@
         "SKILL.md": "sha256:8617e4fe3fcbf5d5bcdd21999165cf72573c25b61e545779c84acdd76c8309f2"
       },
       "observed": {
-        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-        "checked_at": "2026-12-20",
+        "upstream": "257dd28df846e3efef340922a6053963467a3d1f",
+        "checked_at": "2026-12-23",
         "installed": "",
         "origin": [
           "commit",
@@ -189,9 +189,9 @@
       },
       "observed": {
         "installed": "0.1.6",
-        "installed_at": "2026-12-20",
+        "installed_at": "2026-12-23",
         "upstream": "d911ea9ef26bf53b7c16e12786bd5704a6fa58c6",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-dev-skills",
@@ -217,7 +217,7 @@
         "version": "0.6.0"
       },
       "recorded": "2026-12-12",
-      "uses": "阶段 5：非 trivial 改动、跨模块、高风险或禁改目录的独立审查，输出 PASS / NEEDS_CHANGES",
+      "uses": "阶段 5：非 T0 改动的独立审查，输出 PASS / NEEDS_CHANGES",
       "digest": "sha256:bcc159fee0369e24dfd604dd6f8a156d508d2cbadb0aaf2f55b324178877a55a",
       "files": {
         "references/review-playbook.md": "sha256:8d4717e6b93f7cc9f647fa12c9aedf81173593698c4a61b9ccf9f845dc4e5744",
@@ -227,9 +227,9 @@
       },
       "observed": {
         "installed": "0.6.0",
-        "installed_at": "2026-12-20",
+        "installed_at": "2026-12-23",
         "upstream": "f27d042afea561b67231034894e18c2b568d4b25",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-dev-skills",
@@ -270,9 +270,9 @@
       },
       "observed": {
         "installed": "0.8.1",
-        "installed_at": "2026-12-20",
+        "installed_at": "2026-12-23",
         "upstream": "c0fb1021dc4bb074e5b12dfb490ec52c2c3c0920",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-dev-skills",
@@ -310,9 +310,9 @@
       },
       "observed": {
         "installed": "0.6.0",
-        "installed_at": "2026-12-20",
+        "installed_at": "2026-12-23",
         "upstream": "d911ea9ef26bf53b7c16e12786bd5704a6fa58c6",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-dev-skills",
@@ -360,7 +360,7 @@
       },
       "observed": {
         "upstream": "5dfe51eacc47b1f890e2b2c81f4d3c258c431d61",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-frontend",
@@ -395,9 +395,9 @@
       },
       "observed": {
         "installed": "0.8.0",
-        "installed_at": "2026-12-20",
+        "installed_at": "2026-12-23",
         "upstream": "d911ea9ef26bf53b7c16e12786bd5704a6fa58c6",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-dev-skills",
@@ -430,9 +430,9 @@
       },
       "observed": {
         "installed": "0.6.0",
-        "installed_at": "2026-12-20",
+        "installed_at": "2026-12-23",
         "upstream": "f27d042afea561b67231034894e18c2b568d4b25",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-dev-skills",
@@ -468,9 +468,9 @@
       },
       "observed": {
         "installed": "0.1.0",
-        "installed_at": "2026-12-20",
+        "installed_at": "2026-12-23",
         "upstream": "d911ea9ef26bf53b7c16e12786bd5704a6fa58c6",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-dev-skills",
@@ -507,9 +507,9 @@
       },
       "observed": {
         "installed": "0.1.0",
-        "installed_at": "2026-12-20",
+        "installed_at": "2026-12-23",
         "upstream": "0cdd4814f45ff73e0bd67c74257acaef15e9486d",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-dev-skills",
@@ -540,7 +540,7 @@
       },
       "observed": {
         "upstream": "d40d7eaffcf64672a0c740e7b70449a54bc5d34b",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-tone",
@@ -572,9 +572,9 @@
       },
       "observed": {
         "installed": "0.1.0",
-        "installed_at": "2026-12-20",
+        "installed_at": "2026-12-23",
         "upstream": "dab563eff367294800421e356e543c5f9418aad3",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/oil-write",
@@ -639,13 +639,14 @@
       },
       "observed": {
         "upstream": "220653ca9a0c47f8bf3f0c2cc35f9faf688e4169",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "installed": "1.1.0",
         "origin": [
           "commit",
           "ersinkoc/project-architect",
           ""
-        ]
+        ],
+        "installed_at": "2026-12-23"
       }
     },
     {
@@ -711,8 +712,8 @@
         "SKILL.md": "sha256:20084dc9686afb30696ca8b588915b342146fbdc2fa3fab75fb8ff85106e0283"
       },
       "observed": {
-        "upstream": "40b19f35dbeb989f87fae219f700cbc7af635a61",
-        "checked_at": "2026-12-20",
+        "upstream": "6278f7302d5e2e27943ed34fb4e9f7058dda9b1b",
+        "checked_at": "2026-12-23",
         "installed": "",
         "origin": [
           "commit",
@@ -742,8 +743,8 @@
         "SKILL.md": "sha256:43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088"
       },
       "observed": {
-        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-        "checked_at": "2026-12-20",
+        "upstream": "5c89081d4bbeb3d039a42093653f90bb698d780e",
+        "checked_at": "2026-12-23",
         "installed": "",
         "origin": [
           "commit",
@@ -773,8 +774,8 @@
         "SKILL.md": "sha256:d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1"
       },
       "observed": {
-        "upstream": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-        "checked_at": "2026-12-20",
+        "upstream": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+        "checked_at": "2026-12-23",
         "installed": "",
         "origin": [
           "commit",
@@ -808,7 +809,7 @@
       },
       "observed": {
         "upstream": "260e74549ab2d0415d727a2668de61bf730530ae",
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-23",
         "origin": [
           "commit",
           "oil-oil/vibe-hub-skill",
@@ -851,7 +852,7 @@
           "skills/webapp-testing"
         ],
         "upstream": "b9e19e6f44773509fbdd7001d77ff41a49a486c1",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-23"
       },
       "dependency": "conditional",
       "route_role": "真实页面验收",
@@ -891,7 +892,7 @@
       "observed": {
         "installed": "0.0.5",
         "installed_at": "2026-12-23",
-        "upstream": "42896bce7bab2671c399ccee922874e17ada47d7",
+        "upstream": "e7eb679efb3fc4548b2d44fdec57a84a24e0c010",
         "checked_at": "2026-12-23",
         "origin": [
           "commit",
@@ -981,7 +982,7 @@
       }
     }
   ],
-  "env_digest": "1000c1b311edca69cada11ce7bcd9ec83b339e2ceda1c757da36dc4fcee169e0",
+  "env_digest": "119d37167046df4da5efef251f45ffbec65e53aec6aa683362a3e55d8cc9c678",
   "scripts": [
     {
       "name": "run_checks",
@@ -1170,6 +1171,16 @@
       "date": "2026-12-23",
       "version": "0.0.15",
       "reason": "恢复公共 environment 与 habits，登记核心和条件性依赖及安装状态门槛"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "0.0.15",
+      "reason": "统一明确需求与方案确认口径，前置未定业务规则的设计协作，明确非 T0 独立审查，并为超线 playbook 增加目录"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "0.0.16",
+      "reason": "阶段性收口：完成 Oil Dev 路由、行为抽测、设计前置、方案确认和非 T0 独立审查规则统一"
     }
   ],
   "schema": 2,

@@ -35,7 +35,7 @@
 | 写人看得懂的方案、验收和边界 | `oil-plan` | 直接开写 |
 | 视觉方向、交互和设计规范 | `wf-design` / 项目 `DESIGN.md` | 用设计样板代替功能验收 |
 | 前端实现、状态与真实数据对接 | `oil-frontend` + 本流程 | 只做假数据就说完成 |
-| 非 trivial 改动的独立审查 | `oil-code-review` + 干净上下文 | 写代码的同一上下文自审 |
+| 非 T0 改动的独立审查 | `oil-code-review` + 干净上下文 | 写代码的同一上下文自审 |
 | 零行为结构重构 | `oil-refactor` | 把修 bug 或加功能混进重构 |
 | 原因不明的缺陷 | `oil-bug-fix` | 在报错处加兜底 |
 | 长期治理、测试分层、worktree 清理 | `oil-govern` | 凭印象手动整理 |
