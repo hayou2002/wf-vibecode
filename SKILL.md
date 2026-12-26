@@ -3,7 +3,7 @@ name: wf-vibecode
 description: "从想法到可用软件和长期维护。想做产品、评估方案、接手项目、写代码、加功能、修故障、打包、更新、迁移或写项目文档时使用。主动引导非专业用户，按项目组合开发指南，按风险验证。小改直通。不用于纯视觉创作、通用写作或单独 Git 操作。"
 license: MIT
 metadata:
-  version: "0.0.16"
+  version: "0.0.18"
 ---
 
 # 从想法到长期维护
@@ -20,6 +20,16 @@ metadata:
 - 接手旧项目先读已有状态，必要时运行 `python scripts/project.py <项目>` 只读识别线索。修复、升级、退役从当前阶段接续，不重开项目。项目写作与交接用[按需模板](references/templates/project.md)。
 - 用户的措辞不限制专业判断。先把口语还原为领域问题，再判断遗漏的约束、失败代价与成熟做法。用反例验证假设，选择最小可靠方案。专业考虑不等于全部实施。普通小改不展开指南。
 - 新环境可用[开发助手提示词模板](references/templates/AGENTS.md)创建「开发」角色。它是模型运行契约，需将当前 wf-vibecode 入口、意图分流、专家路由、wf-design 协作、验证门槛与授权边界写成可执行规则；它不等同于交接项目事实的项目级 AGENTS.md。工作流本身不自动改宿主角色。维护时用[对照场景](evals/behavior.md)检查口语与专业表述能否得到同等保障。
+
+## Blood 专项入口
+
+项目含 `.blood` 源码、`package.blood`、`workspace.blood`，或用户点名 Blood 时，直接读 [Blood 专项 SOP](references/sops/blood.md)，沿用六步到交付维护。新建独立 CLI、离线批处理、可替换的原生或 WASM 计算模块时，在选型阶段优先评估它。未选用即退出该分支，不探测、不安装、不影响分享版。Blood 分支内 `wf-design` 按需协作，缺失走专项内的设计交接方式。
+
+## Git 治理入口
+
+当任务跨多个切片、持续多天、涉及多个 Agent、存在大量未完成改动，或用户需要知道项目整体进度时，进入 `wf-github-ops` 的复杂项目治理。先盘点分支、工作树、未提交差异和最近提交，再决定是否隔离工作线。治理协议只在 `wf-github-ops` 维护，Vibe Code 负责触发、任务切片和验收。
+
+允许自动做本地状态盘点、创建安全的本地分支或工作树，以及在完整切片验证后创建本地提交。每次都向用户说明工作线、分支、工作树、提交包含范围、验证状态和下一步。push、PR、合并、删除、回滚、Release 和部署仍需单独授权。
 
 ## 什么时候用
 
@@ -39,7 +49,7 @@ metadata:
 | --- | --- | --- | --- |
 | 4 做小 | 先做一条端到端能用的纵向切片；复用优先；不顺手扩大 | 能跑、能演示；diff 对得上验收和改动预算 | `oil-frontend` |
 | 5 验真 | 跑分层检查、真实操作和独立评审；每条结论对一条证据 | 关键路径有证据；非 T0 改动有独立评审，无法完成时明确缺口，不得以自查替代 | `run_checks.py`、`oil-code-review`、`webapp-testing` |
-| 6 收口 | 看最终 diff；说清能用什么、改了什么、验了什么、没做什么 | 用户知道怎么用、哪里还没好、下一步是什么 | `git-ship`、`wf-github-ops`（授权后）；治理信号出现时才用 `oil-govern` |
+| 6 收口 | 看最终 diff；说清能用什么、改了什么、验了什么、没做什么 | 用户知道怎么用、哪里还没好、下一步是什么 | `wf-github-ops`（治理与 Git 交付）；`git-ship`（用户明确完整发布）；治理信号出现时才用 `oil-govern` |
 
 T0 小改走 1→4→5→6；T1/T2 覆盖适用判据，规则和方向已经明确时复用既有结论，不重复确认或出样。裁剪不跳过安全、数据、回归和非 T0 独立审查。
 路径决定做法，阶段判据不可跳过；裁剪只减少细节，不跳过意图、安全和回归。
@@ -142,4 +152,4 @@ py -3 <技能目录>/scripts/run_checks.py list <项目>
 
 规则、状态或交互未定时，选型前与 `wf-design` 共定行为。按[可选能力参考](references/expert-routing.md)按需选择专业能力，不自动串联上游技能。开发负责实现与验证，设计负责复核体验。Git、上传和 Release 交 `wf-github-ops`，明确分支、PR、合并走 `git-ship`，部署仍须单独授权。办公文档交 `wf-office` 与 `learning-material-design`，学习过程交 `wf-study`。同一阶段只由一个业务工作流主责，交接写清输入、返回产物和验收人。
 
-负责组织打包、签名、发布与维护并核实结果，优先使用项目已有工具，确认渠道、费用、密钥归属及授权。无发布授权交本地产物，小改不走全流程。上游只在 macOS 实测，Windows 兼容情况见 [system-map.md](references/system-map.md)。详细步骤见 [playbook.md](references/playbook.md)，公共依赖见 [environment.md](references/environment.md) 与 [dependencies.md](references/dependencies.md)，交付清单见 [product-delivery.md](references/product-delivery.md)，长期治理见 [project-governance.md](references/project-governance.md)。
+负责组织打包、签名、发布与维护并核实结果，优先使用项目已有工具，确认渠道、费用、密钥归属及授权。无发布授权交本地产物，小改不走全流程。上游只在 macOS 实测，Windows 兼容情况见 [system-map.md](references/system-map.md)。详细步骤见 [playbook.md](references/playbook.md)，公共依赖见 [environment.md](references/environment.md) 与 [dependencies.md](references/dependencies.md)，交付清单见 [product-delivery.md](references/product-delivery.md)，长期治理见 [project-governance.md](references/project-governance.md)。Blood 专项见 [sops/index.md](references/sops/index.md)，其中的设计速查供 `wf-design` 只读引用。
