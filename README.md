@@ -6,7 +6,7 @@
 
 [Blood 专项](references/sops/blood.md) 随工作流提供。已有 Blood 项目直接沿用，新建独立工具或计算模块优先评估。使用其他技术栈无需安装 Blood，设计协作也可独立完成。
 
-**v0.0.17** · [安装](#安装) · [试一个需求](#试一个需求) · [开发助手](#开发助手) · [可选能力参考](references/expert-routing.md) · [验收样例](evals/behavior.md)
+**v0.0.18** · [安装](#安装) · [试一个需求](#试一个需求) · [开发助手](#开发助手) · [可选能力参考](references/expert-routing.md) · [验收样例](evals/behavior.md)
 
 ## 安装
 
