@@ -3,7 +3,8 @@ name: wf-vibecode
 description: "从想法到可用软件和长期维护。想做产品、评估方案、接手项目、写代码、加功能、修故障、打包、更新、迁移或写项目文档时使用。主动引导非专业用户，按项目组合开发指南，按风险验证。小改直通。不用于纯视觉创作、通用写作或单独 Git 操作。"
 license: MIT
 metadata:
-  version: "0.0.18"
+<<<<<<< HEAD
+  version: "0.0.19"
 ---
 
 # 从想法到长期维护
@@ -18,7 +19,7 @@ metadata:
 - 只有想法或求建议，先做产品负责人和技术顾问，按[项目全程引导](references/lifecycle.md)判断值不值得做、如何更早试用。只讨论就停在建议。
 - 从零开发、发布、重大升级或陌生类型，按[指南索引](references/guides/index.md)组合产品形态、业务领域和工程风险。立项或重大约束变化按[技术选型](references/guides/technology-selection.md)比较整套方案，接手沿用有效决定。给用户当前目标、下一次可试用的成果、最值得讨论的决定，沿现有六步推进。阶段可合并，不逐关要批准。
 - 接手旧项目先读已有状态，必要时运行 `python scripts/project.py <项目>` 只读识别线索。修复、升级、退役从当前阶段接续，不重开项目。项目写作与交接用[按需模板](references/templates/project.md)。
-- 用户的措辞不限制专业判断。先把口语还原为领域问题，再判断遗漏的约束、失败代价与成熟做法。用反例验证假设，选择最小可靠方案。专业考虑不等于全部实施。普通小改不展开指南。
+- 用户的措辞不限制专业判断。先把口语还原为领域问题，再判断遗漏的约束、失败代价与成熟做法。用反例验证假设，选择最小可靠方案。需要参考时，分开使用产品参考与技术参考。产品参考用于理解用户任务和体验路径，技术参考用于判断实现、约束、可靠性和维护。参考不可用时依据项目事实和已核实能力继续，并标记未验证项。专业考虑不等于全部实施。普通小改不展开指南。
 - 新环境可用[开发助手提示词模板](references/templates/AGENTS.md)创建「开发」角色。它是模型运行契约，需将当前 wf-vibecode 入口、意图分流、专家路由、wf-design 协作、验证门槛与授权边界写成可执行规则；它不等同于交接项目事实的项目级 AGENTS.md。工作流本身不自动改宿主角色。维护时用[对照场景](evals/behavior.md)检查口语与专业表述能否得到同等保障。
 
 ## Blood 专项入口
@@ -114,7 +115,7 @@ T2 或高风险改动可以使用 `wf-agent-team`。角色是职责，不是固�
 
 执行时先过 [constraints.md](references/constraints.md) 的六条：意图确认、证据才算完成、高风险先停、不碰用户改动、一次只做一小片、清理可恢复。违反任一条，这次就不算做完。
 
-通用工程方法、失败处理和验收边界见 [constraints.md](references/constraints.md)、[playbook.md](references/playbook.md) 和 [habits.md](references/habits.md)。公共依赖与首次配置见 [environment.md](references/environment.md) 和 [dependencies.md](references/dependencies.md)。宿主的个人习惯、模型偏好和本机映射不随公开工作流分发。
+通用工程方法、失败处理和验收边界见 [constraints.md](references/constraints.md)、[playbook.md](references/playbook.md) 和 [habits.md](references/habits.md)。公共依赖与首次配置见 [environment.md](references/environment.md) 和 [dependencies.md](references/dependencies.md)。产品与技术参考都按任务选择，不整库加载。宿主的个人习惯、模型偏好和本机映射不随公开工作流分发。
 
 ## 验证与证据
 
