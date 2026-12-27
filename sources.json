@@ -4,7 +4,7 @@
   "route": "从想法到软件交付、写代码、修故障、升级维护与项目写作",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "sources": [
     {
       "name": "blast-radius",
@@ -890,10 +890,10 @@
         "SKILL.md": "sha256:e8b99dbf12b4dcf5dce6d795a6b42a57ae29d1db041054cfc71f9dd4148aa499"
       },
       "observed": {
-        "installed": "0.0.5",
-        "installed_at": "2026-12-23",
-        "upstream": "e7eb679efb3fc4548b2d44fdec57a84a24e0c010",
-        "checked_at": "2026-12-23",
+        "installed": "0.0.10",
+        "installed_at": "2026-12-26",
+        "upstream": "1bd989389095d98ad8bcbb4b63847f8020453d8f",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "hayou2002/wf-agent-team",
@@ -923,10 +923,10 @@
       "digest": "sha256:52d93b8e7eec7d874037fa4db7448442837d07adca020836cad472562ca96946",
       "file_count": 3651,
       "observed": {
-        "installed": "0.2.14",
-        "installed_at": "2026-12-23",
-        "upstream": "177a197df75fcb33d71fdbcb24318948dd462cfb",
-        "checked_at": "2026-12-23",
+        "installed": "0.2.17",
+        "installed_at": "2026-12-26",
+        "upstream": "11960044227d1d6a539e3bfbf8a23f3647794a95",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "hayou2002/wf-design",
@@ -970,10 +970,10 @@
         "tests/test_repo_scan.py": "sha256:fb0ffec7952b7af35c66b9e9f06b3ad9b0e82e479e41d4a0fea6628b465f36d3"
       },
       "observed": {
-        "installed": "0.0.4",
-        "installed_at": "2026-12-23",
-        "upstream": "ae8f09ab0a48c216c284513b0b55ec23e1678da5",
-        "checked_at": "2026-12-23",
+        "installed": "0.0.5",
+        "installed_at": "2026-12-26",
+        "upstream": "0d0460e4f6a4c4bbc4158741d598621a6294b481",
+        "checked_at": "2026-12-26",
         "origin": [
           "commit",
           "hayou2002/wf-github-ops",
@@ -982,7 +982,7 @@
       }
     }
   ],
-  "env_digest": "119d37167046df4da5efef251f45ffbec65e53aec6aa683362a3e55d8cc9c678",
+  "env_digest": "3658607a2b1f7e43111147161c41e506ae57b6a6b6aeff6639d33cfc2954711c",
   "scripts": [
     {
       "name": "run_checks",
@@ -1181,6 +1181,16 @@
       "date": "2026-12-23",
       "version": "0.0.16",
       "reason": "阶段性收口：完成 Oil Dev 路由、行为抽测、设计前置、方案确认和非 T0 独立审查规则统一"
+    },
+    {
+      "date": "2026-12-26",
+      "version": "0.0.19",
+      "reason": "加入创建期与运行期参考设计，补充参考驱动协作与领域化降级规则"
+    },
+    {
+      "date": "2026-12-27",
+      "version": "0.0.20",
+      "reason": "整合共享主路由与专业边界，补充回归证据"
     }
   ],
   "schema": 2,
