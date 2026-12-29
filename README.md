@@ -1,6 +1,6 @@
 # wf-vibecode
 
-![wf-vibecode 从离线记账的需求出发，用断网保存和重启核账来验收](assets/readme/hero.svg)
+![wf-vibecode：小猫工程实验室，接通线缆让机器人亮起眼睛](assets/readme/hero.webp)
 
 **用日常语言说出你想做的软件。** `wf-vibecode` 帮开发助手判断该复用什么、怎样选技术栈、先做哪一部分，以及用什么结果证明它能用。新项目、已有代码、故障修复和后续升级都能从当前阶段开始。
 
