@@ -2,7 +2,7 @@
 
 > 由 wf-maker 生成，请勿手改；要改就改 `sources.json` 后重跑 `wf.py env`。
 
-更新时间：2026-12-27
+更新时间：2026-12-23
 
 ## 开工前自检
 
@@ -43,9 +43,9 @@
 | to-tickets | optional | 6634aff3416b6cd9cc6ac825ab68349096ff35eb / 上游 255351f0a1d3 (2026-12-23) | 引用 | GitHub mattpocock/skills › skills/engineering/to-tickets | npx --yes skills add mattpocock/skills --skill to-tickets | 按问题由 references/expert-routing.md 调用原版 |
 | vibehub | core | 260e74549ab2d0415d727a2668de61bf730530ae / 上游 260e74549ab2 (2026-12-23) | 引用 | GitHub oil-oil/vibe-hub-skill › skills/vibehub | npx --yes skills add oil-oil/vibe-hub-skill --skill vibehub | 阶段 1：把口语需求翻准，给术语一句人话解释；不硬加教学 |
 | webapp-testing | conditional | c82f95bc9d46 / 上游 b9e19e6f4477 (2026-12-23) | 引用 | GitHub anthropics/skills › skills/webapp-testing | npx --yes skills add anthropics/skills --skill webapp-testing | 阶段 5：web 界面真浏览器验证（可选） |
-| wf-agent-team | conditional | 0.0.11 / 上游 1bd989389095 (2026-12-26) | 引用 | GitHub hayou2002/wf-agent-team | npx --yes skills add hayou2002/wf-agent-team | 按职责选可用助手，独立审查隔离上下文，不依赖固定角色名 |
-| wf-design | conditional | 0.2.3 / 本机 0.2.18 / 上游 11960044227d (2026-12-26) | 引用 | GitHub hayou2002/wf-design | npx --yes skills add hayou2002/wf-design | 按需交接产品、视觉、交互、文案和动效，工程交付与验收回本流程 |
-| wf-github-ops | optional | 0.0.3 / 本机 0.0.6 / 上游 0d0460e4f6a4 (2026-12-26) | 引用 | GitHub hayou2002/wf-github-ops | npx --yes skills add hayou2002/wf-github-ops | 已授权的版本管理和分发 |
+| wf-agent-team | conditional | 0.0.3 / 本机 0.0.5 / 上游 e7eb679efb3f (2026-12-23) | 引用 | GitHub hayou2002/wf-agent-team | npx --yes skills add hayou2002/wf-agent-team | 复杂项目按需协作，版本与文件按本机副本核对 |
+| wf-design | conditional | 0.2.3 / 本机 0.2.14 / 上游 177a197df75f (2026-12-23) | 引用 | GitHub hayou2002/wf-design | npx --yes skills add hayou2002/wf-design | 按需交接产品、视觉、交互、文案和动效，工程交付与验收回本流程 |
+| wf-github-ops | optional | 0.0.3 / 本机 0.0.4 / 上游 ae8f09ab0a48 (2026-12-23) | 引用 | GitHub hayou2002/wf-github-ops | npx --yes skills add hayou2002/wf-github-ops | 已授权的版本管理和分发 |
 
 ## 自定义配置
 
