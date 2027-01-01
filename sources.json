@@ -4,7 +4,7 @@
   "route": "从想法到软件交付、写代码、修故障、升级维护与项目写作",
   "status": "active",
   "created": "2026-11-13",
-  "updated": "2026-12-27",
+  "updated": "2027-01-01",
   "sources": [
     {
       "name": "blast-radius",
@@ -870,24 +870,27 @@
         "root": "library",
         "rel": "wf-agent-team",
         "url": "https://github.com/hayou2002/wf-agent-team",
-        "version": "0.0.3"
+        "version": "0.0.11"
       },
-      "recorded": "2026-12-20",
-      "uses": "复杂项目按需协作，版本与文件按本机副本核对",
-      "digest": "sha256:d4bbeda2e53a01e78f87c651a64104cba7e5bf67a0c322c36dbac6075f4b1171",
+      "recorded": "2027-01-01",
+      "uses": "按职责选可用助手，独立审查隔离上下文，不依赖固定角色名",
+      "digest": "sha256:32751d38664d91004b3b59609c2c22c0ee64146516f01855b2f695bbf2029423",
       "files": {
-        "agents/Designer.toml": "sha256:e74d93a6c03d6591ce0d641e5c45d1d2e4045615f33a94c8e93043bbec31a115",
-        "agents/Executor.toml": "sha256:98155129c1c318681fa2d66f7eaf70ddc4ed24e0eae6ccbbd1e0f8e0f51c8c06",
-        "agents/ExpertAdvisor.toml": "sha256:7ae1b14ae57e84fc52899f8c67ae399421bec0c82e301505e7b962bad41fc6df",
-        "agents/Explorer.toml": "sha256:c922a99183b7b95a298b4caf82106689cf53b70d9b805701bee20d6e1fd345af",
-        "agents/Reviewer.toml": "sha256:56936ec99f36873925f12247c9b159076b620e0707493c6b5ad8f1b543306e31",
-        "assets/readme/hero.svg": "sha256:c76cb35a1f9f745f4635f575bcb1c137bbbd6a172781b204cd7a2fee89924a06",
-        "references/default-sentinel.toml.example": "sha256:efb17dab35669dfda8cdae704f790e655c93ac9bc7706a974022a87d5fab2067",
-        "references/environment.md": "sha256:ba93f7018d81419518ee0cef88fd6676315d85d996e97abe4a76c2a75db49ae2",
-        "references/habits.md": "sha256:14f96b38f9cd63a2b8b8fdd718e22e6c6db63186fbce3f920dd14bf15926e151",
-        "references/playbook.md": "sha256:841bd762a5a82a795f06c1c137baa7079a3d79f5a6c80c9ffa13ffd2b245580b",
-        "references/setup.md": "sha256:50f21fc6999bf0c65587c228fd05f764eb43e340328f63df2fb486847ba1c7d7",
-        "SKILL.md": "sha256:e8b99dbf12b4dcf5dce6d795a6b42a57ae29d1db041054cfc71f9dd4148aa499"
+        "agents/Artisan.toml": "sha256:f8aaf6b68f9f6d57928b3e655d7a81f13e77e4d9e47b91ef947853e1ddf54d17",
+        "agents/Designer.toml": "sha256:17e65302fe4bd7dc723e956b251a9899eb8c792711f669d58c8ab9a6e08304ca",
+        "agents/Explorer.toml": "sha256:a609b10383a6a13655c339acfc54fed3a1307284e084ff70e49a04487074049d",
+        "agents/Programer.toml": "sha256:8507492648355a3db62d8cf7c41b3f7e96b96cf3af7f7de0469dad3115bd7f12",
+        "assets/readme/hero.svg": "sha256:4b43080fb0e864a66cec59f2811430def8d87169a88ea23bd6d4c10aefb8480c",
+        "references/default-sentinel.toml.example": "sha256:65d1628f3a3363633b9ba684dad3a2a72b8cc2913a60a45e4cc2b1ad9059a07a",
+        "references/dependencies.md": "sha256:631c856e9a6649019d2974a7233b9f2f40eb1b8e0f9a44e96ea89ae3892b557c",
+        "references/environment.md": "sha256:efd2f6955605d113c98a2372399b71509858941deac53c137a28cf0b6b553234",
+        "references/habits.md": "sha256:49af5213dbb69ddce69a3f39168ddae54a42c4682c2d0c53bb5795ea0a9b40da",
+        "references/playbook.md": "sha256:6a8bc6719b943468e5b237d3592c10bfaeffb356efc022636031e18690c5afbb",
+        "references/roles.md": "sha256:ede67332612ab3bc44ed5b9fa26d29f44a46721d331c467528b60757f54842db",
+        "references/setup.md": "sha256:25a1e37807d723daa4489f82895905c1ffad475215d6c79bf23992c3c158b9cc",
+        "scripts/check_deps.py": "sha256:e8350f5bfb8c18da4311f58e00efe58d6855d71b118d0804b8d6b5ea55e4f496",
+        "SKILL.md": "sha256:030f8c4eb1024cd4246d6d68486f3febe93d07795394744d40fa68c3bad79652",
+        "tests/test_team.py": "sha256:5ed01ce83622322a5efb425f40abd71a1c256e2f50fd41f559fa25e2087d42e1"
       },
       "observed": {
         "installed": "0.0.10",
@@ -982,7 +985,7 @@
       }
     }
   ],
-  "env_digest": "3658607a2b1f7e43111147161c41e506ae57b6a6b6aeff6639d33cfc2954711c",
+  "env_digest": "d9fdb7d89c15d16f2e651d47eab5b883ed68786a8e1dacec8fa87b6b32862d64",
   "scripts": [
     {
       "name": "run_checks",
@@ -1191,6 +1194,36 @@
       "date": "2026-12-27",
       "version": "0.0.20",
       "reason": "整合共享主路由与专业边界，补充回归证据"
+    },
+    {
+      "date": "2027-01-01",
+      "version": "0.0.21",
+      "reason": "按实际任务判断需求，同步试用路径与开发助手模板"
+    },
+    {
+      "date": "2027-01-01",
+      "version": "0.0.22",
+      "reason": "补充共享专业知识与独立使用校验"
+    },
+    {
+      "date": "2027-01-01",
+      "version": "0.0.23",
+      "reason": "开发助手模板接入产品判断、体验排查与独立使用路径"
+    },
+    {
+      "date": "2027-01-01",
+      "version": "0.0.24",
+      "reason": "补齐需求取舍、规则原型、写入恢复和选型反证"
+    },
+    {
+      "date": "2027-01-01",
+      "version": "0.0.25",
+      "reason": "核实响应计时和中断边界，合并重复分工规则，同步模板"
+    },
+    {
+      "date": "2027-01-01",
+      "version": "0.0.26",
+      "reason": "精简开发助手模板，保留结果凭据与旧任务验证"
     }
   ],
   "schema": 2,
